@@ -1,0 +1,278 @@
+2026-12-07 17:59:44.397 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-07 17:59:46.060 [INF] Now listening on: https://localhost:7178
+2026-12-07 17:59:46.063 [INF] Now listening on: http://localhost:5167
+2026-12-07 17:59:46.216 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-07 17:59:46.237 [INF] Hosting environment: Development
+2026-12-07 17:59:46.240 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-07 18:09:36.203 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-07 18:09:36.893 [INF] Now listening on: https://localhost:7178
+2026-12-07 18:09:36.896 [INF] Now listening on: http://localhost:5167
+2026-12-07 18:09:36.952 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-07 18:09:36.954 [INF] Hosting environment: Development
+2026-12-07 18:09:36.956 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-07 18:11:16.235 [INF] Request starting HTTP/1.1 GET http://localhost:5167/api/hl7/test - null null
+2026-12-07 18:11:16.525 [INF] HTTP GET /api/hl7/test responded 307 in 5.0066 ms
+2026-12-07 18:11:16.538 [INF] Request finished HTTP/1.1 GET http://localhost:5167/api/hl7/test - 307 0 null 315.9674ms
+2026-12-07 18:11:16.664 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-07 18:11:16.841 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 18:11:16.930 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-07 18:12:21.394 [ERR] Error C:\Program Files\InITeC\Mdl HL7\InITeC.Mdl.Synk.Doc.In.HL7.dll Unable to load one or more of the requested types.
+Could not load file or assembly 'InITeC.Mdl.Synk.Doc, Version=2.3.32.0, Culture=neutral, PublicKeyToken=null'. The system cannot find the file specified.
+Could not load file or assembly 'InITeC.Mdl.HL7, Version=1.5.1.0, Culture=neutral, PublicKeyToken=null'. The system cannot find the file specified. in test get method.
+System.Reflection.ReflectionTypeLoadException: Unable to load one or more of the requested types.
+Could not load file or assembly 'InITeC.Mdl.Synk.Doc, Version=2.3.32.0, Culture=neutral, PublicKeyToken=null'. The system cannot find the file specified.
+Could not load file or assembly 'InITeC.Mdl.HL7, Version=1.5.1.0, Culture=neutral, PublicKeyToken=null'. The system cannot find the file specified.
+   at System.Reflection.RuntimeModule.GetDefinedTypes()
+   at System.Reflection.RuntimeModule.GetTypes()
+   at HL7FuseWebApi.Controllers.HL7Controller.Test() in C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\Controllers\HL7Controller.cs:line 57
+System.IO.FileNotFoundException: Could not load file or assembly 'InITeC.Mdl.Synk.Doc, Version=2.3.32.0, Culture=neutral, PublicKeyToken=null'. The system cannot find the file specified.
+File name: 'InITeC.Mdl.Synk.Doc, Version=2.3.32.0, Culture=neutral, PublicKeyToken=null'
+System.IO.FileNotFoundException: Could not load file or assembly 'InITeC.Mdl.HL7, Version=1.5.1.0, Culture=neutral, PublicKeyToken=null'. The system cannot find the file specified.
+File name: 'InITeC.Mdl.HL7, Version=1.5.1.0, Culture=neutral, PublicKeyToken=null'
+2026-12-07 18:12:31.713 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2026-12-07 18:12:31.729 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi) in 74790.5565ms
+2026-12-07 18:12:31.731 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 18:12:31.733 [ERR] HTTP GET /api/hl7/test responded 500 in 75052.2603 ms
+2026-12-07 18:12:31.738 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 500 null application/json; charset=utf-8 75074.3787ms
+2026-12-07 18:12:31.794 [INF] Request starting HTTP/2 GET https://localhost:7178/favicon.ico - null null
+2026-12-07 18:12:31.807 [INF] HTTP GET /favicon.ico responded 404 in 5.1955 ms
+2026-12-07 18:12:31.811 [INF] Request finished HTTP/2 GET https://localhost:7178/favicon.ico - 404 0 null 17.703ms
+2026-12-07 18:12:31.819 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7178/favicon.ico, Response status code: 404
+2026-12-07 18:12:39.845 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-07 18:12:39.859 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 18:12:39.861 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-07 18:13:05.606 [ERR] Error C:\Program Files\InITeC\Mdl HL7\InITeC.Mdl.Synk.Doc.In.HL7.dll Unable to load one or more of the requested types.
+Could not load file or assembly 'InITeC.Mdl.Synk.Doc, Version=2.3.32.0, Culture=neutral, PublicKeyToken=null'. The system cannot find the file specified.
+Could not load file or assembly 'InITeC.Mdl.HL7, Version=1.5.1.0, Culture=neutral, PublicKeyToken=null'. The system cannot find the file specified. in test get method.
+System.Reflection.ReflectionTypeLoadException: Unable to load one or more of the requested types.
+Could not load file or assembly 'InITeC.Mdl.Synk.Doc, Version=2.3.32.0, Culture=neutral, PublicKeyToken=null'. The system cannot find the file specified.
+Could not load file or assembly 'InITeC.Mdl.HL7, Version=1.5.1.0, Culture=neutral, PublicKeyToken=null'. The system cannot find the file specified.
+   at System.Reflection.RuntimeModule.GetDefinedTypes()
+   at System.Reflection.RuntimeModule.GetTypes()
+   at HL7FuseWebApi.Controllers.HL7Controller.Test() in C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\Controllers\HL7Controller.cs:line 57
+System.IO.FileNotFoundException: Could not load file or assembly 'InITeC.Mdl.Synk.Doc, Version=2.3.32.0, Culture=neutral, PublicKeyToken=null'. The system cannot find the file specified.
+File name: 'InITeC.Mdl.Synk.Doc, Version=2.3.32.0, Culture=neutral, PublicKeyToken=null'
+System.IO.FileNotFoundException: Could not load file or assembly 'InITeC.Mdl.HL7, Version=1.5.1.0, Culture=neutral, PublicKeyToken=null'. The system cannot find the file specified.
+File name: 'InITeC.Mdl.HL7, Version=1.5.1.0, Culture=neutral, PublicKeyToken=null'
+2026-12-07 18:13:05.641 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2026-12-07 18:13:05.643 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi) in 25779.4705ms
+2026-12-07 18:13:05.645 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 18:13:05.647 [ERR] HTTP GET /api/hl7/test responded 500 in 25789.2127 ms
+2026-12-07 18:13:05.649 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 500 null application/json; charset=utf-8 25803.7682ms
+2026-12-07 18:13:09.052 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-07 18:13:09.060 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 18:13:09.062 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-07 18:25:02.628 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-07 18:25:03.241 [INF] Now listening on: https://localhost:7178
+2026-12-07 18:25:03.244 [INF] Now listening on: http://localhost:5167
+2026-12-07 18:25:03.305 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-07 18:25:03.306 [INF] Hosting environment: Development
+2026-12-07 18:25:03.308 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-07 18:25:55.161 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-07 18:25:55.340 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 18:25:55.374 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-07 18:27:25.348 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-07 18:27:26.009 [INF] Now listening on: https://localhost:7178
+2026-12-07 18:27:26.012 [INF] Now listening on: http://localhost:5167
+2026-12-07 18:27:26.083 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-07 18:27:26.085 [INF] Hosting environment: Development
+2026-12-07 18:27:26.087 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-07 18:27:42.871 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-07 18:27:43.045 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 18:27:43.091 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-07 18:28:50.260 [ERR] Error C:\Program Files\InITeC\Mdl HL7\InITeC.Mdl.Synk.Doc.In.HL7.dll Unable to load one or more of the requested types.
+Could not load file or assembly 'InITeC.Mdl.Synk.Doc, Version=2.3.32.0, Culture=neutral, PublicKeyToken=null'. The system cannot find the file specified.
+Could not load file or assembly 'InITeC.Mdl.HL7, Version=1.5.1.0, Culture=neutral, PublicKeyToken=null'. The system cannot find the file specified. in test get method.
+System.Reflection.ReflectionTypeLoadException: Unable to load one or more of the requested types.
+Could not load file or assembly 'InITeC.Mdl.Synk.Doc, Version=2.3.32.0, Culture=neutral, PublicKeyToken=null'. The system cannot find the file specified.
+Could not load file or assembly 'InITeC.Mdl.HL7, Version=1.5.1.0, Culture=neutral, PublicKeyToken=null'. The system cannot find the file specified.
+   at System.Reflection.RuntimeModule.GetDefinedTypes()
+   at System.Reflection.RuntimeModule.GetTypes()
+   at HL7FuseWebApi.Controllers.HL7Controller.Test() in C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\Controllers\HL7Controller.cs:line 57
+System.IO.FileNotFoundException: Could not load file or assembly 'InITeC.Mdl.Synk.Doc, Version=2.3.32.0, Culture=neutral, PublicKeyToken=null'. The system cannot find the file specified.
+File name: 'InITeC.Mdl.Synk.Doc, Version=2.3.32.0, Culture=neutral, PublicKeyToken=null'
+System.IO.FileNotFoundException: Could not load file or assembly 'InITeC.Mdl.HL7, Version=1.5.1.0, Culture=neutral, PublicKeyToken=null'. The system cannot find the file specified.
+File name: 'InITeC.Mdl.HL7, Version=1.5.1.0, Culture=neutral, PublicKeyToken=null'
+2026-12-07 18:28:50.273 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2026-12-07 18:28:50.285 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi) in 67186.1549ms
+2026-12-07 18:28:50.288 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 18:28:50.294 [ERR] HTTP GET /api/hl7/test responded 500 in 67302.2699 ms
+2026-12-07 18:28:50.302 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 500 null application/json; charset=utf-8 67436.459ms
+2026-12-07 18:28:54.969 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-07 18:28:54.988 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 18:28:54.990 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-07 18:32:46.659 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-07 18:32:47.135 [INF] Now listening on: https://localhost:7178
+2026-12-07 18:32:47.146 [INF] Now listening on: http://localhost:5167
+2026-12-07 18:32:47.228 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-07 18:32:47.230 [INF] Hosting environment: Development
+2026-12-07 18:32:47.232 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-07 18:32:54.175 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-07 18:32:54.380 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 18:32:54.414 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-07 18:34:05.486 [ERR] Error C:\Program Files\InITeC\Mdl HL7\InITeC.Mdl.Synk.Doc.In.HL7.dll Unable to load one or more of the requested types.
+Could not load file or assembly 'InITeC.Mdl.Synk.Doc, Version=2.3.32.0, Culture=neutral, PublicKeyToken=null'. The system cannot find the file specified.
+Could not load file or assembly 'InITeC.Mdl.HL7, Version=1.5.2.0, Culture=neutral, PublicKeyToken=null'. The system cannot find the file specified. in test get method.
+System.Reflection.ReflectionTypeLoadException: Unable to load one or more of the requested types.
+Could not load file or assembly 'InITeC.Mdl.Synk.Doc, Version=2.3.32.0, Culture=neutral, PublicKeyToken=null'. The system cannot find the file specified.
+Could not load file or assembly 'InITeC.Mdl.HL7, Version=1.5.2.0, Culture=neutral, PublicKeyToken=null'. The system cannot find the file specified.
+   at System.Reflection.RuntimeModule.GetDefinedTypes()
+   at System.Reflection.RuntimeModule.GetTypes()
+   at HL7FuseWebApi.Controllers.HL7Controller.Test() in C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\Controllers\HL7Controller.cs:line 57
+System.IO.FileNotFoundException: Could not load file or assembly 'InITeC.Mdl.Synk.Doc, Version=2.3.32.0, Culture=neutral, PublicKeyToken=null'. The system cannot find the file specified.
+File name: 'InITeC.Mdl.Synk.Doc, Version=2.3.32.0, Culture=neutral, PublicKeyToken=null'
+System.IO.FileNotFoundException: Could not load file or assembly 'InITeC.Mdl.HL7, Version=1.5.2.0, Culture=neutral, PublicKeyToken=null'. The system cannot find the file specified.
+File name: 'InITeC.Mdl.HL7, Version=1.5.2.0, Culture=neutral, PublicKeyToken=null'
+2026-12-07 18:34:05.537 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2026-12-07 18:34:05.550 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi) in 71128.2356ms
+2026-12-07 18:34:05.553 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 18:34:05.558 [ERR] HTTP GET /api/hl7/test responded 500 in 71262.3438 ms
+2026-12-07 18:34:05.568 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 500 null application/json; charset=utf-8 71398.1194ms
+2026-12-07 18:34:07.826 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-07 18:34:07.845 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 18:34:07.848 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-07 18:49:15.380 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-07 18:49:16.062 [INF] Now listening on: https://localhost:7178
+2026-12-07 18:49:16.066 [INF] Now listening on: http://localhost:5167
+2026-12-07 18:49:16.130 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-07 18:49:16.132 [INF] Hosting environment: Development
+2026-12-07 18:49:16.134 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-07 18:49:22.154 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-07 18:49:22.377 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 18:49:22.418 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-07 18:51:52.114 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-07 18:51:52.777 [INF] Now listening on: https://localhost:7178
+2026-12-07 18:51:52.780 [INF] Now listening on: http://localhost:5167
+2026-12-07 18:51:52.841 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-07 18:51:52.844 [INF] Hosting environment: Development
+2026-12-07 18:51:52.847 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-07 18:52:01.679 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-07 18:52:01.839 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 18:52:01.879 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-07 18:52:23.316 [INF] Executing NotFoundObjectResult, writing value of type 'System.String'.
+2026-12-07 18:52:23.345 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi) in 21453.1399ms
+2026-12-07 18:52:23.371 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 18:52:23.408 [INF] HTTP GET /api/hl7/test responded 404 in 21611.8020 ms
+2026-12-07 18:52:23.425 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 404 null application/json; charset=utf-8 21752.4596ms
+2026-12-07 18:53:52.496 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-07 18:53:53.428 [INF] Now listening on: https://localhost:7178
+2026-12-07 18:53:53.432 [INF] Now listening on: http://localhost:5167
+2026-12-07 18:53:53.530 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-07 18:53:53.533 [INF] Hosting environment: Development
+2026-12-07 18:53:53.535 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-07 18:55:01.486 [INF] Request starting HTTP/1.1 GET http://localhost:5167/api/hl7/test - null null
+2026-12-07 18:55:01.627 [INF] HTTP GET /api/hl7/test responded 307 in 12.6761 ms
+2026-12-07 18:55:01.637 [INF] Request finished HTTP/1.1 GET http://localhost:5167/api/hl7/test - 307 0 null 158.1236ms
+2026-12-07 18:55:01.659 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-07 18:55:01.735 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 18:55:01.790 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-07 19:53:36.351 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-07 19:53:36.968 [INF] Now listening on: https://localhost:7178
+2026-12-07 19:53:36.971 [INF] Now listening on: http://localhost:5167
+2026-12-07 19:53:37.063 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-07 19:53:37.065 [INF] Hosting environment: Development
+2026-12-07 19:53:37.067 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-07 19:56:21.932 [INF] Request starting HTTP/1.1 GET http://localhost:5167/api/hl7/test - null null
+2026-12-07 19:56:22.101 [INF] HTTP GET /api/hl7/test responded 307 in 2.5159 ms
+2026-12-07 19:56:22.110 [INF] Request finished HTTP/1.1 GET http://localhost:5167/api/hl7/test - 307 0 null 187.1897ms
+2026-12-07 19:56:22.126 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-07 19:56:22.196 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 19:56:22.246 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-07 19:57:37.546 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2026-12-07 19:57:37.558 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi) in 75304.4362ms
+2026-12-07 19:57:37.561 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 19:57:37.563 [ERR] HTTP GET /api/hl7/test responded 500 in 75429.5683 ms
+2026-12-07 19:57:37.568 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 500 null application/json; charset=utf-8 75442.0527ms
+2026-12-07 19:57:46.546 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-07 19:57:46.570 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 19:57:46.571 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-07 20:01:26.193 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2026-12-07 20:01:26.196 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi) in 219622.2637ms
+2026-12-07 20:01:26.198 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 20:01:26.199 [ERR] HTTP GET /api/hl7/test responded 500 in 219633.4521 ms
+2026-12-07 20:01:26.202 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 500 null application/json; charset=utf-8 219655.9485ms
+2026-12-07 20:05:14.221 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-07 20:05:14.773 [INF] Now listening on: https://localhost:7178
+2026-12-07 20:05:14.776 [INF] Now listening on: http://localhost:5167
+2026-12-07 20:05:14.840 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-07 20:05:14.842 [INF] Hosting environment: Development
+2026-12-07 20:05:14.844 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-07 20:05:21.540 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-07 20:05:21.736 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 20:05:21.779 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-07 20:06:23.554 [INF] Executing NotFoundObjectResult, writing value of type 'System.String'.
+2026-12-07 20:06:23.566 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi) in 61779.9385ms
+2026-12-07 20:06:23.569 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 20:06:23.574 [INF] HTTP GET /api/hl7/test responded 404 in 61900.4105 ms
+2026-12-07 20:06:23.585 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 404 null application/json; charset=utf-8 62049.3ms
+2026-12-07 20:06:29.075 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-07 20:06:29.097 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 20:06:29.098 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-07 20:06:31.782 [INF] Executing NotFoundObjectResult, writing value of type 'System.String'.
+2026-12-07 20:06:31.786 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi) in 2685.4336ms
+2026-12-07 20:06:31.789 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 20:06:31.792 [INF] HTTP GET /api/hl7/test responded 404 in 2697.9933 ms
+2026-12-07 20:06:31.795 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 404 null application/json; charset=utf-8 2721.07ms
+2026-12-07 20:06:35.035 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-07 20:06:35.048 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 20:06:35.051 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-07 20:07:23.153 [INF] Executing NotFoundObjectResult, writing value of type 'System.String'.
+2026-12-07 20:07:23.157 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi) in 48104.1801ms
+2026-12-07 20:07:23.160 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 20:07:23.162 [INF] HTTP GET /api/hl7/test responded 404 in 48117.8721 ms
+2026-12-07 20:07:23.165 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 404 null application/json; charset=utf-8 48129.544ms
+2026-12-07 20:07:25.888 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-07 20:07:25.896 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 20:07:25.903 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-07 20:16:57.089 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-07 20:16:57.631 [INF] Now listening on: https://localhost:7178
+2026-12-07 20:16:57.634 [INF] Now listening on: http://localhost:5167
+2026-12-07 20:16:57.702 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-07 20:16:57.704 [INF] Hosting environment: Development
+2026-12-07 20:16:57.705 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-07 20:17:09.040 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-07 20:17:09.194 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 20:17:09.229 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-07 20:20:39.381 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-07 20:20:40.051 [INF] Now listening on: https://localhost:7178
+2026-12-07 20:20:40.053 [INF] Now listening on: http://localhost:5167
+2026-12-07 20:20:40.107 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-07 20:20:40.109 [INF] Hosting environment: Development
+2026-12-07 20:20:40.111 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-07 20:20:50.030 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-07 20:20:50.191 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 20:20:50.224 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-07 20:21:27.340 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2026-12-07 20:21:27.352 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi) in 37120.6579ms
+2026-12-07 20:21:27.356 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 20:21:27.360 [ERR] HTTP GET /api/hl7/test responded 500 in 37217.3791 ms
+2026-12-07 20:21:27.368 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 500 null application/json; charset=utf-8 37345.2729ms
+2026-12-07 20:21:33.053 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-07 20:21:33.063 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 20:21:33.065 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-07 20:23:27.318 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`2[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-07 20:23:27.324 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi) in 114255.8713ms
+2026-12-07 20:23:27.326 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 20:23:27.328 [INF] HTTP GET /api/hl7/test responded 200 in 114268.4976 ms
+2026-12-07 20:23:27.331 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 200 null application/json; charset=utf-8 114277.9866ms
+2026-12-07 22:08:31.599 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-07 22:08:33.140 [INF] Now listening on: https://localhost:7178
+2026-12-07 22:08:33.144 [INF] Now listening on: http://localhost:5167
+2026-12-07 22:08:33.275 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-07 22:08:33.280 [INF] Hosting environment: Development
+2026-12-07 22:08:33.282 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-07 22:10:39.657 [INF] Request starting HTTP/1.1 GET http://localhost:5167/api/hl7/test - null null
+2026-12-07 22:10:39.845 [INF] HTTP GET /api/hl7/test responded 307 in 3.5192 ms
+2026-12-07 22:10:39.855 [INF] Request finished HTTP/1.1 GET http://localhost:5167/api/hl7/test - 307 0 null 210.6479ms
+2026-12-07 22:10:39.901 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-07 22:10:40.004 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 22:10:40.061 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-07 22:31:16.184 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-07 22:31:16.779 [INF] Now listening on: https://localhost:7178
+2026-12-07 22:31:16.781 [INF] Now listening on: http://localhost:5167
+2026-12-07 22:31:16.824 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-07 22:31:16.826 [INF] Hosting environment: Development
+2026-12-07 22:31:16.827 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-07 22:31:20.261 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-07 22:31:20.508 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-07 22:31:20.540 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).

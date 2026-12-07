@@ -3,12 +3,14 @@ using HL7Fuse.Services.Protocol;
 using HL7FuseWebApi.Models;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.SignalR.Protocol;
 using Microsoft.IdentityModel.Tokens;
 using NHapi.Base.Model;
 using NHapi.Base.Parser;
 using SuperSocket.SocketBase.Command;
 using System.IdentityModel.Tokens.Jwt;
 using System.Reflection;
+using System.Runtime.Loader;
 using System.Security.Claims;
 using System.Text;
 
@@ -22,11 +24,42 @@ public class HL7Controller : ControllerBase
     private readonly ILogger<HL7Controller> _logger;
     private readonly IConfiguration _configuration;
     private readonly IServiceProvider _serviceProvider;
-    public HL7Controller(IConfiguration configuration, IServiceProvider serviceProvider, ILogger<HL7Controller> logger)
+    private readonly IWebHostEnvironment _environment;
+    public HL7Controller(IConfiguration configuration, IServiceProvider serviceProvider, ILogger<HL7Controller> logger, IWebHostEnvironment webHostEnvironment)
     {
         _configuration = configuration;
         _serviceProvider = serviceProvider;
         _logger = logger;
+        _environment = webHostEnvironment;
+    }
+    [Produces("application/json")]
+    [AllowAnonymous]
+    [HttpGet("test")]
+    public async Task<IActionResult> Test()
+    {
+        ICommand<MLLPSession, HL7RequestInfo> commandInstance;
+        String strConfigExist = String.Empty;
+        try
+        {
+            PipeParser parser = new PipeParser();
+            IMessage hl7ToProcessMessage = parser.Parse("MSH|^~\\&|SISTEMA_RICEVENTE|STRUTTURA_RIC|SISTEMA_MITTENTE|STRUTTURA_MITT|20261207194100||ACK|MSG00001|P|2.5\r\nMSA|AA|MSG_ORIGINALE_123|Messaggio elaborato con successo");
+            // 1. Carico l'assembly nel contesto predefinito
+            commandInstance = HL7CommandLoader.CaricaComandoPerVersione<ICommand<MLLPSession, HL7RequestInfo>>(_logger, _configuration, _environment, hl7ToProcessMessage, out strConfigExist);
+
+            if (commandInstance == null)
+                return NotFound($"Nessuna classe trovata in gradi di getire il mesasggio.");
+        }
+        catch (Exception ex)
+        {
+            return StatusCode(500, $"Error  {ex.Message} in test get method.");
+        }   
+
+        return Ok(new
+        {
+            strConfigExist = strConfigExist,
+            targetType = $"targetType={commandInstance.Name}",
+            message = "Test completato con successo."
+        });
     }
 
     [Produces("application/json")]
@@ -87,48 +120,43 @@ public class HL7Controller : ControllerBase
 
         PipeParser parser = new PipeParser();
         IMessage hl7ToProcessMessage = parser.Parse(HL7Message);
+        String strConfigExist = String.Empty;
 
-        // 1. Legge il nome dell'assembly da appsettings.json
-        string? assemblyName = _configuration["commandAssemblies:assembly"];
-        if (string.IsNullOrWhiteSpace(assemblyName))
-            return BadRequest("Configurazione 'commandAssemblies:assembly' mancante.");
-
-        ICommand<MLLPSession, HL7RequestInfo> commandInstance = null;
-        // 2. Carica l'assembly
-        Assembly assembly = Assembly.Load(assemblyName);
-
-        // 3. Recupera il tipo (sostituisci con il nome completo della tua classe o cercala per interfaccia)
-        Type interfaceType = typeof(ICommand<MLLPSession, HL7RequestInfo>);
-        Type? targetType = assembly.GetTypes()
-            .FirstOrDefault(t => interfaceType.IsAssignableFrom(t) && t.IsClass && !t.IsAbstract);
-
-        if (targetType == null)
-            return NotFound($"Nessuna classe che implementa {interfaceType.Name} trovata in {assemblyName}.");
-
-        // 4. Istanzia la classe risolvendo eventuali dipendenze dal container DI
-        commandInstance = (ICommand<MLLPSession, HL7RequestInfo>)ActivatorUtilities.CreateInstance(_serviceProvider, targetType);
-        HL7RequestInfo hL7RequestInfo = new HL7RequestInfo()
+        try
         {
-             ErrorMessage = null,
-             Key = Guid.NewGuid().ToString(),
-             Message = hl7ToProcessMessage
-        };
-        commandInstance.ExecuteCommand(null, hL7RequestInfo);
-        //serve a scopo d itest
-        //hL7RequestInfo.ResponseMessage = hl7ToProcessMessage;
+            // 1. Carico l'assembly nel contesto predefinito
+            ICommand<MLLPSession, HL7RequestInfo> commandInstance = HL7CommandLoader.CaricaComandoPerVersione<ICommand<MLLPSession, HL7RequestInfo>>(_logger, _configuration, _environment, hl7ToProcessMessage, out strConfigExist);
 
-        if (hL7RequestInfo.WasUnknownRequest)
-            return BadRequest("Was Unknown HL7 Request");
-        if (!String.IsNullOrEmpty(hL7RequestInfo.ErrorMessage))
-            return BadRequest($"Errore grave: {hL7RequestInfo.ErrorMessage}");
-        // Qui inserirai la tua logica di parsing o inoltro del messaggio HL7
-        await Task.CompletedTask;
-        //return Ok(new
-        //{
-        //    WasUnknownRequest = hL7RequestInfo.WasUnknownRequest,
-        //    ErrorMessage = hL7RequestInfo.ErrorMessage,
-        //    ResponseMessage = parser.Encode(hL7RequestInfo.ResponseMessage)
-        //});
-        return Ok(parser.Encode(hL7RequestInfo.ResponseMessage));
+            if (commandInstance == null)
+                return NotFound($"Nessuna classe trovata in gradi di getire il mesasggio.");
+
+            HL7RequestInfo hL7RequestInfo = new HL7RequestInfo()
+            {
+                 ErrorMessage = null,
+                 Key = Guid.NewGuid().ToString(),
+                 Message = hl7ToProcessMessage
+            };
+            commandInstance.ExecuteCommand(null, hL7RequestInfo);
+            //serve a scopo d itest
+            //hL7RequestInfo.ResponseMessage = hl7ToProcessMessage;
+
+            if (hL7RequestInfo.WasUnknownRequest)
+                return BadRequest("Was Unknown HL7 Request");
+            if (!String.IsNullOrEmpty(hL7RequestInfo.ErrorMessage))
+                return BadRequest($"Errore grave: {hL7RequestInfo.ErrorMessage}");
+            // Qui inserirai la tua logica di parsing o inoltro del messaggio HL7
+            await Task.CompletedTask;
+            //return Ok(new
+            //{
+            //    WasUnknownRequest = hL7RequestInfo.WasUnknownRequest,
+            //    ErrorMessage = hL7RequestInfo.ErrorMessage,
+            //    ResponseMessage = parser.Encode(hL7RequestInfo.ResponseMessage)
+            //});
+            return Ok(parser.Encode(hL7RequestInfo.ResponseMessage));
+        }
+        catch (Exception ex)
+        {
+            return BadRequest($"Sever error {ex.Message}.");
+        }
     }
 }
