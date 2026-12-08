@@ -174,3 +174,612 @@
 2026-12-08 16:18:49.371 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
 2026-12-08 16:18:49.376 [INF] HTTP GET /api/hl7/test responded 200 in 14530.8611 ms
 2026-12-08 16:18:49.385 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 200 null application/json; charset=utf-8 14681.0237ms
+2026-12-08 19:34:43.173 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-08 19:34:43.994 [INF] Now listening on: https://localhost:7178
+2026-12-08 19:34:43.998 [INF] Now listening on: http://localhost:5167
+2026-12-08 19:34:44.092 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 19:34:44.095 [INF] Hosting environment: Development
+2026-12-08 19:34:44.097 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-08 19:37:09.767 [INF] Request starting HTTP/1.1 POST http://localhost:5167/api/hl7/login - application/x-www-form-urlencoded 193
+2026-12-08 19:37:09.854 [INF] HTTP POST /api/hl7/login responded 307 in 4.9723 ms
+2026-12-08 19:37:09.868 [INF] Request finished HTTP/1.1 POST http://localhost:5167/api/hl7/login - 307 0 null 115.8298ms
+2026-12-08 19:37:10.107 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/login - application/x-www-form-urlencoded 193
+2026-12-08 19:37:10.216 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 19:37:10.280 [INF] Route matched with {action = "Login", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(HL7FuseWebApi.Models.Login) on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 19:37:12.273 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-08 19:37:12.295 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi) in 2004.3968ms
+2026-12-08 19:37:12.297 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 19:37:12.299 [INF] HTTP POST /api/hl7/login responded 200 in 2182.1029 ms
+2026-12-08 19:37:12.304 [INF] Request finished HTTP/1.1 POST https://localhost:7178/api/hl7/login - 200 null application/json; charset=utf-8 2196.488ms
+2026-12-08 19:37:13.530 [INF] Request starting HTTP/1.1 POST http://localhost:5167/api/hl7/send - application/hl7-v2; charset=utf-8 22555
+2026-12-08 19:37:13.533 [INF] HTTP POST /api/hl7/send responded 307 in 0.1224 ms
+2026-12-08 19:37:13.536 [INF] Request finished HTTP/1.1 POST http://localhost:5167/api/hl7/send - 307 0 null 6.5863ms
+2026-12-08 19:37:13.549 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/send - application/hl7-v2; charset=utf-8 22555
+2026-12-08 19:37:13.558 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-08 19:37:13.564 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-08 19:37:13.565 [INF] HTTP POST /api/hl7/send responded 401 in 12.6150 ms
+2026-12-08 19:37:13.567 [INF] Request finished HTTP/1.1 POST https://localhost:7178/api/hl7/send - 401 0 null 18.0374ms
+2026-12-08 19:37:13.588 [INF] Connection id "0HNQLB92A8J52", Request id "0HNQLB92A8J52:00000001": the application completed without reading the entire request body.
+2026-12-08 19:37:50.309 [INF] Request starting HTTP/1.1 POST http://localhost:5167/api/hl7/login - application/x-www-form-urlencoded 193
+2026-12-08 19:37:50.313 [INF] HTTP POST /api/hl7/login responded 307 in 0.0362 ms
+2026-12-08 19:37:50.315 [INF] Request finished HTTP/1.1 POST http://localhost:5167/api/hl7/login - 307 0 null 5.7513ms
+2026-12-08 19:37:50.328 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/login - application/x-www-form-urlencoded 193
+2026-12-08 19:37:50.334 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 19:37:50.335 [INF] Route matched with {action = "Login", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(HL7FuseWebApi.Models.Login) on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 19:37:56.095 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-08 19:37:56.161 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi) in 5823.173ms
+2026-12-08 19:37:56.163 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 19:37:56.165 [INF] HTTP POST /api/hl7/login responded 200 in 5834.0271 ms
+2026-12-08 19:37:56.167 [INF] Request finished HTTP/1.1 POST https://localhost:7178/api/hl7/login - 200 null application/json; charset=utf-8 5839.1671ms
+2026-12-08 19:38:15.670 [INF] Request starting HTTP/1.1 POST http://localhost:5167/api/hl7/send - application/hl7-v2; charset=utf-8 22555
+2026-12-08 19:38:15.675 [INF] HTTP POST /api/hl7/send responded 307 in 0.0405 ms
+2026-12-08 19:38:15.768 [INF] Request finished HTTP/1.1 POST http://localhost:5167/api/hl7/send - 307 0 null 97.8475ms
+2026-12-08 19:38:15.781 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/send - application/hl7-v2; charset=utf-8 22555
+2026-12-08 19:38:15.784 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-08 19:38:15.785 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-08 19:38:15.786 [INF] HTTP POST /api/hl7/send responded 401 in 2.9300 ms
+2026-12-08 19:38:15.791 [INF] Request finished HTTP/1.1 POST https://localhost:7178/api/hl7/send - 401 0 null 10.6007ms
+2026-12-08 19:38:15.796 [INF] Connection id "0HNQLB92A8J56", Request id "0HNQLB92A8J56:00000001": the application completed without reading the entire request body.
+2026-12-08 19:39:48.375 [INF] Request starting HTTP/1.1 POST http://localhost:5167/api/hl7/login - application/x-www-form-urlencoded 193
+2026-12-08 19:39:48.380 [INF] HTTP POST /api/hl7/login responded 307 in 0.0444 ms
+2026-12-08 19:39:48.383 [INF] Request finished HTTP/1.1 POST http://localhost:5167/api/hl7/login - 307 0 null 7.9002ms
+2026-12-08 19:39:48.392 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/login - application/x-www-form-urlencoded 193
+2026-12-08 19:39:48.396 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 19:39:48.397 [INF] Route matched with {action = "Login", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(HL7FuseWebApi.Models.Login) on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 19:39:49.446 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-08 19:39:49.449 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi) in 1049.8592ms
+2026-12-08 19:39:49.451 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 19:39:49.453 [INF] HTTP POST /api/hl7/login responded 200 in 1057.9672 ms
+2026-12-08 19:39:49.456 [INF] Request finished HTTP/1.1 POST https://localhost:7178/api/hl7/login - 200 null application/json; charset=utf-8 1063.5831ms
+2026-12-08 19:39:56.813 [INF] Request starting HTTP/1.1 POST http://localhost:5167/api/hl7/send - application/hl7-v2; charset=utf-8 22555
+2026-12-08 19:39:56.816 [INF] HTTP POST /api/hl7/send responded 307 in 0.0287 ms
+2026-12-08 19:39:56.818 [INF] Request finished HTTP/1.1 POST http://localhost:5167/api/hl7/send - 307 0 null 5.7481ms
+2026-12-08 19:39:56.828 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/send - application/hl7-v2; charset=utf-8 22555
+2026-12-08 19:39:56.832 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-08 19:39:56.833 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-08 19:39:56.835 [INF] HTTP POST /api/hl7/send responded 401 in 3.0695 ms
+2026-12-08 19:39:56.837 [INF] Request finished HTTP/1.1 POST https://localhost:7178/api/hl7/send - 401 0 null 8.5581ms
+2026-12-08 19:39:56.840 [INF] Connection id "0HNQLB92A8J5A", Request id "0HNQLB92A8J5A:00000001": the application completed without reading the entire request body.
+2026-12-08 19:41:47.635 [INF] Request starting HTTP/1.1 POST http://localhost:5167/api/hl7/login - application/x-www-form-urlencoded 193
+2026-12-08 19:41:47.639 [INF] HTTP POST /api/hl7/login responded 307 in 0.0430 ms
+2026-12-08 19:41:47.641 [INF] Request finished HTTP/1.1 POST http://localhost:5167/api/hl7/login - 307 0 null 5.7647ms
+2026-12-08 19:41:47.659 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/login - application/x-www-form-urlencoded 193
+2026-12-08 19:41:47.663 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 19:41:47.665 [INF] Route matched with {action = "Login", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(HL7FuseWebApi.Models.Login) on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 19:41:55.660 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-08 19:41:55.663 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi) in 7995.2819ms
+2026-12-08 19:41:55.665 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 19:41:55.666 [INF] HTTP POST /api/hl7/login responded 200 in 8003.7209 ms
+2026-12-08 19:41:55.669 [INF] Request finished HTTP/1.1 POST https://localhost:7178/api/hl7/login - 200 null application/json; charset=utf-8 8010.3409ms
+2026-12-08 19:42:13.845 [INF] Request starting HTTP/1.1 POST http://localhost:5167/api/hl7/send - application/hl7-v2; charset=utf-8 22555
+2026-12-08 19:42:13.849 [INF] HTTP POST /api/hl7/send responded 307 in 0.0343 ms
+2026-12-08 19:42:13.851 [INF] Request finished HTTP/1.1 POST http://localhost:5167/api/hl7/send - 307 0 null 5.7674ms
+2026-12-08 19:42:13.862 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/send - application/hl7-v2; charset=utf-8 22555
+2026-12-08 19:42:13.866 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-08 19:42:13.867 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-08 19:42:13.868 [INF] HTTP POST /api/hl7/send responded 401 in 2.4085 ms
+2026-12-08 19:42:13.871 [INF] Request finished HTTP/1.1 POST https://localhost:7178/api/hl7/send - 401 0 null 8.4549ms
+2026-12-08 19:42:13.875 [INF] Connection id "0HNQLB92A8J5E", Request id "0HNQLB92A8J5E:00000001": the application completed without reading the entire request body.
+2026-12-08 19:44:18.847 [INF] Request starting HTTP/1.1 POST http://localhost:5167/api/hl7/login - application/x-www-form-urlencoded 193
+2026-12-08 19:44:18.851 [INF] HTTP POST /api/hl7/login responded 307 in 0.0411 ms
+2026-12-08 19:44:18.854 [INF] Request finished HTTP/1.1 POST http://localhost:5167/api/hl7/login - 307 0 null 6.7884ms
+2026-12-08 19:44:18.992 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/login - application/x-www-form-urlencoded 193
+2026-12-08 19:44:18.996 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 19:44:18.997 [INF] Route matched with {action = "Login", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(HL7FuseWebApi.Models.Login) on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 19:44:19.802 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-08 19:44:19.805 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi) in 805.2193ms
+2026-12-08 19:44:19.807 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 19:44:19.809 [INF] HTTP POST /api/hl7/login responded 200 in 812.9739 ms
+2026-12-08 19:44:19.812 [INF] Request finished HTTP/1.1 POST https://localhost:7178/api/hl7/login - 200 null application/json; charset=utf-8 819.627ms
+2026-12-08 19:44:25.890 [INF] Request starting HTTP/1.1 POST http://localhost:5167/api/hl7/send - application/hl7-v2; charset=utf-8 22555
+2026-12-08 19:44:25.894 [INF] HTTP POST /api/hl7/send responded 307 in 0.1148 ms
+2026-12-08 19:44:25.896 [INF] Request finished HTTP/1.1 POST http://localhost:5167/api/hl7/send - 307 0 null 5.7369ms
+2026-12-08 19:44:25.908 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/send - application/hl7-v2; charset=utf-8 22555
+2026-12-08 19:44:25.911 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-08 19:44:25.912 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-08 19:44:25.913 [INF] HTTP POST /api/hl7/send responded 401 in 2.3921 ms
+2026-12-08 19:44:25.915 [INF] Request finished HTTP/1.1 POST https://localhost:7178/api/hl7/send - 401 0 null 7.2398ms
+2026-12-08 19:44:25.919 [INF] Connection id "0HNQLB92A8J5I", Request id "0HNQLB92A8J5I:00000001": the application completed without reading the entire request body.
+2026-12-08 19:49:13.849 [INF] Request starting HTTP/1.1 POST http://localhost:5167/api/hl7/login - application/x-www-form-urlencoded 193
+2026-12-08 19:49:13.854 [INF] HTTP POST /api/hl7/login responded 307 in 0.1765 ms
+2026-12-08 19:49:13.857 [INF] Request finished HTTP/1.1 POST http://localhost:5167/api/hl7/login - 307 0 null 8.6427ms
+2026-12-08 19:49:14.014 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/login - application/x-www-form-urlencoded 193
+2026-12-08 19:49:14.018 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 19:49:14.021 [INF] Route matched with {action = "Login", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(HL7FuseWebApi.Models.Login) on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 19:49:56.913 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-08 19:49:56.916 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi) in 42892.3448ms
+2026-12-08 19:49:56.919 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 19:49:56.921 [INF] HTTP POST /api/hl7/login responded 200 in 42903.1671 ms
+2026-12-08 19:49:56.923 [INF] Request finished HTTP/1.1 POST https://localhost:7178/api/hl7/login - 200 null application/json; charset=utf-8 42909.7381ms
+2026-12-08 19:50:18.929 [INF] Request starting HTTP/1.1 POST http://localhost:5167/api/hl7/send - application/hl7-v2; charset=utf-8 22555
+2026-12-08 19:50:18.933 [INF] HTTP POST /api/hl7/send responded 307 in 0.0387 ms
+2026-12-08 19:50:18.935 [INF] Request finished HTTP/1.1 POST http://localhost:5167/api/hl7/send - 307 0 null 6.2599ms
+2026-12-08 19:50:18.946 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/send - application/hl7-v2; charset=utf-8 22555
+2026-12-08 19:50:18.950 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-08 19:50:18.952 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-08 19:50:18.953 [INF] HTTP POST /api/hl7/send responded 401 in 3.4935 ms
+2026-12-08 19:50:18.955 [INF] Request finished HTTP/1.1 POST https://localhost:7178/api/hl7/send - 401 0 null 9.2328ms
+2026-12-08 19:50:18.960 [INF] Connection id "0HNQLB92A8J5M", Request id "0HNQLB92A8J5M:00000001": the application completed without reading the entire request body.
+2026-12-08 19:53:06.026 [INF] Request starting HTTP/1.1 POST http://localhost:5167/api/hl7/login - application/x-www-form-urlencoded 193
+2026-12-08 19:53:06.032 [INF] HTTP POST /api/hl7/login responded 307 in 0.0469 ms
+2026-12-08 19:53:06.034 [INF] Request finished HTTP/1.1 POST http://localhost:5167/api/hl7/login - 307 0 null 8.5743ms
+2026-12-08 19:53:06.050 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/login - application/x-www-form-urlencoded 193
+2026-12-08 19:53:06.054 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 19:53:06.055 [INF] Route matched with {action = "Login", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(HL7FuseWebApi.Models.Login) on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 19:53:10.358 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-08 19:53:10.360 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi) in 4302.4554ms
+2026-12-08 19:53:10.362 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 19:53:10.363 [INF] HTTP POST /api/hl7/login responded 200 in 4309.4601 ms
+2026-12-08 19:53:10.365 [INF] Request finished HTTP/1.1 POST https://localhost:7178/api/hl7/login - 200 null application/json; charset=utf-8 4315.4374ms
+2026-12-08 19:58:45.056 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-08 19:58:45.977 [INF] Now listening on: https://localhost:7178
+2026-12-08 19:58:45.980 [INF] Now listening on: http://localhost:5167
+2026-12-08 19:58:46.086 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 19:58:46.088 [INF] Hosting environment: Development
+2026-12-08 19:58:46.090 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-08 19:58:46.352 [INF] Request starting HTTP/1.1 POST http://localhost:5167/api/hl7/login - application/x-www-form-urlencoded 193
+2026-12-08 19:58:46.440 [INF] HTTP POST /api/hl7/login responded 307 in 4.6929 ms
+2026-12-08 19:58:46.458 [INF] Request finished HTTP/1.1 POST http://localhost:5167/api/hl7/login - 307 0 null 123.1018ms
+2026-12-08 19:58:46.546 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/login - application/x-www-form-urlencoded 193
+2026-12-08 19:58:46.629 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 19:58:46.701 [INF] Route matched with {action = "Login", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(HL7FuseWebApi.Models.Login) on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 19:58:48.326 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-08 19:58:48.350 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi) in 1638.4771ms
+2026-12-08 19:58:48.352 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 19:58:48.353 [INF] HTTP POST /api/hl7/login responded 200 in 1801.7748 ms
+2026-12-08 19:58:48.358 [INF] Request finished HTTP/1.1 POST https://localhost:7178/api/hl7/login - 200 null application/json; charset=utf-8 1812.3684ms
+2026-12-08 19:58:54.200 [INF] Request starting HTTP/1.1 POST http://localhost:5167/api/hl7/send - application/hl7-v2; charset=utf-8 22555
+2026-12-08 19:58:54.205 [INF] HTTP POST /api/hl7/send responded 307 in 0.1385 ms
+2026-12-08 19:58:54.209 [INF] Request finished HTTP/1.1 POST http://localhost:5167/api/hl7/send - 307 0 null 8.0994ms
+2026-12-08 19:58:54.223 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/send - application/hl7-v2; charset=utf-8 22555
+2026-12-08 19:58:54.231 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-08 19:58:54.238 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-08 19:58:54.240 [INF] HTTP POST /api/hl7/send responded 401 in 13.7979 ms
+2026-12-08 19:58:54.243 [INF] Request finished HTTP/1.1 POST https://localhost:7178/api/hl7/send - 401 0 null 19.9943ms
+2026-12-08 19:58:54.250 [INF] Connection id "0HNQLBL4NF3BT", Request id "0HNQLBL4NF3BT:00000001": the application completed without reading the entire request body.
+2026-12-08 19:59:31.547 [INF] Request starting HTTP/1.1 POST http://localhost:5167/api/hl7/login - application/x-www-form-urlencoded 193
+2026-12-08 19:59:31.552 [INF] HTTP POST /api/hl7/login responded 307 in 0.0779 ms
+2026-12-08 19:59:31.556 [INF] Request finished HTTP/1.1 POST http://localhost:5167/api/hl7/login - 307 0 null 9.0934ms
+2026-12-08 19:59:31.602 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/login - application/x-www-form-urlencoded 193
+2026-12-08 19:59:31.694 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 19:59:31.700 [INF] Route matched with {action = "Login", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(HL7FuseWebApi.Models.Login) on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 19:59:33.504 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-08 19:59:33.508 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi) in 1799.8759ms
+2026-12-08 19:59:33.510 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 19:59:33.512 [INF] HTTP POST /api/hl7/login responded 200 in 1821.6943 ms
+2026-12-08 19:59:33.515 [INF] Request finished HTTP/1.1 POST https://localhost:7178/api/hl7/login - 200 null application/json; charset=utf-8 1912.7036ms
+2026-12-08 19:59:41.548 [INF] Request starting HTTP/1.1 POST http://localhost:5167/api/hl7/send - application/hl7-v2; charset=utf-8 22555
+2026-12-08 19:59:41.551 [INF] HTTP POST /api/hl7/send responded 307 in 0.0308 ms
+2026-12-08 19:59:41.554 [INF] Request finished HTTP/1.1 POST http://localhost:5167/api/hl7/send - 307 0 null 5.6892ms
+2026-12-08 19:59:41.567 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/send - application/hl7-v2; charset=utf-8 22555
+2026-12-08 19:59:41.571 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-08 19:59:41.574 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-08 19:59:41.575 [INF] HTTP POST /api/hl7/send responded 401 in 4.3709 ms
+2026-12-08 19:59:41.577 [INF] Request finished HTTP/1.1 POST https://localhost:7178/api/hl7/send - 401 0 null 10.64ms
+2026-12-08 19:59:41.581 [INF] Connection id "0HNQLBL4NF3C1", Request id "0HNQLBL4NF3C1:00000001": the application completed without reading the entire request body.
+2026-12-08 20:01:54.163 [INF] Request starting HTTP/1.1 POST http://localhost:5167/api/hl7/login - application/x-www-form-urlencoded 193
+2026-12-08 20:01:54.167 [INF] HTTP POST /api/hl7/login responded 307 in 0.0568 ms
+2026-12-08 20:01:54.170 [INF] Request finished HTTP/1.1 POST http://localhost:5167/api/hl7/login - 307 0 null 7.5331ms
+2026-12-08 20:01:55.209 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/login - application/x-www-form-urlencoded 193
+2026-12-08 20:01:55.214 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 20:01:55.217 [INF] Route matched with {action = "Login", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(HL7FuseWebApi.Models.Login) on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 20:01:55.220 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-08 20:01:55.223 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi) in 3.6415ms
+2026-12-08 20:01:55.226 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 20:01:55.228 [INF] HTTP POST /api/hl7/login responded 200 in 14.0791 ms
+2026-12-08 20:01:55.232 [INF] Request finished HTTP/1.1 POST https://localhost:7178/api/hl7/login - 200 null application/json; charset=utf-8 22.8742ms
+2026-12-08 20:01:56.603 [INF] Request starting HTTP/1.1 POST http://localhost:5167/api/hl7/send - application/hl7-v2; charset=utf-8 22555
+2026-12-08 20:01:56.607 [INF] HTTP POST /api/hl7/send responded 307 in 0.0437 ms
+2026-12-08 20:01:56.610 [INF] Request finished HTTP/1.1 POST http://localhost:5167/api/hl7/send - 307 0 null 6.8841ms
+2026-12-08 20:01:56.643 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/send - application/hl7-v2; charset=utf-8 22555
+2026-12-08 20:01:56.647 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-08 20:01:56.649 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-08 20:01:56.651 [INF] HTTP POST /api/hl7/send responded 401 in 3.4780 ms
+2026-12-08 20:01:56.653 [INF] Request finished HTTP/1.1 POST https://localhost:7178/api/hl7/send - 401 0 null 10.0821ms
+2026-12-08 20:01:56.658 [INF] Connection id "0HNQLBL4NF3C4", Request id "0HNQLBL4NF3C4:00000001": the application completed without reading the entire request body.
+2026-12-08 20:05:26.037 [INF] Request starting HTTP/1.1 POST http://localhost:5167/api/hl7/send - application/hl7-v2; charset=utf-8 22555
+2026-12-08 20:05:26.042 [INF] HTTP POST /api/hl7/send responded 307 in 0.0411 ms
+2026-12-08 20:05:26.045 [INF] Request finished HTTP/1.1 POST http://localhost:5167/api/hl7/send - 307 0 null 7.9414ms
+2026-12-08 20:05:26.059 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/send - application/hl7-v2; charset=utf-8 22555
+2026-12-08 20:05:26.063 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-08 20:05:26.064 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-08 20:05:26.065 [INF] HTTP POST /api/hl7/send responded 401 in 2.4105 ms
+2026-12-08 20:05:26.067 [INF] Request finished HTTP/1.1 POST https://localhost:7178/api/hl7/send - 401 0 null 8.1607ms
+2026-12-08 20:05:26.070 [INF] Connection id "0HNQLBL4NF3C6", Request id "0HNQLBL4NF3C6:00000001": the application completed without reading the entire request body.
+2026-12-08 20:07:51.580 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/login - application/x-www-form-urlencoded 193
+2026-12-08 20:07:51.585 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 20:07:51.591 [INF] Route matched with {action = "Login", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(HL7FuseWebApi.Models.Login) on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 20:07:51.598 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-08 20:07:51.602 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi) in 6.6046ms
+2026-12-08 20:07:51.605 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 20:07:51.607 [INF] HTTP POST /api/hl7/login responded 200 in 22.3493 ms
+2026-12-08 20:07:51.610 [INF] Request finished HTTP/1.1 POST https://localhost:7178/api/hl7/login - 200 null application/json; charset=utf-8 29.6588ms
+2026-12-08 20:07:52.368 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/send - application/hl7-v2; charset=utf-8 22555
+2026-12-08 20:07:52.443 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Send (HL7FuseWebApi)'
+2026-12-08 20:07:52.460 [INF] Route matched with {action = "Send", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Send(System.String) on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 20:07:52.766 [INF] Ricevuto messaggio HL7 di 22555 caratteri
+2026-12-08 20:08:23.525 [WRN] Config exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 20:08:24.624 [INF] Executing BadRequestObjectResult, writing value of type 'System.String'.
+2026-12-08 20:08:24.628 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Send (HL7FuseWebApi) in 32164.8324ms
+2026-12-08 20:08:24.630 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Send (HL7FuseWebApi)'
+2026-12-08 20:08:24.632 [INF] HTTP POST /api/hl7/send responded 400 in 32259.9152 ms
+2026-12-08 20:08:24.635 [INF] Request finished HTTP/1.1 POST https://localhost:7178/api/hl7/send - 400 null text/plain; charset=utf-8 32266.8685ms
+2026-12-08 20:08:58.207 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/login - application/x-www-form-urlencoded 193
+2026-12-08 20:08:58.211 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 20:08:58.220 [INF] Route matched with {action = "Login", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(HL7FuseWebApi.Models.Login) on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 20:08:59.596 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-08 20:08:59.601 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi) in 1378.2974ms
+2026-12-08 20:08:59.603 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 20:08:59.604 [INF] HTTP POST /api/hl7/login responded 200 in 1393.1482 ms
+2026-12-08 20:08:59.607 [INF] Request finished HTTP/1.1 POST https://localhost:7178/api/hl7/login - 200 null application/json; charset=utf-8 1399.7127ms
+2026-12-08 20:09:00.729 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/send - application/hl7-v2; charset=utf-8 22555
+2026-12-08 20:09:00.735 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Send (HL7FuseWebApi)'
+2026-12-08 20:09:00.747 [INF] Route matched with {action = "Send", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Send(System.String) on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 20:09:04.367 [INF] Ricevuto messaggio HL7 di 22555 caratteri
+2026-12-08 20:09:18.401 [WRN] Config exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 20:10:53.760 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-08 20:10:54.408 [INF] Now listening on: https://localhost:7178
+2026-12-08 20:10:54.410 [INF] Now listening on: http://localhost:5167
+2026-12-08 20:10:54.471 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 20:10:54.473 [INF] Hosting environment: Development
+2026-12-08 20:10:54.474 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-08 20:11:33.529 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/login - application/x-www-form-urlencoded 193
+2026-12-08 20:11:33.650 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 20:11:33.708 [INF] Route matched with {action = "Login", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(HL7FuseWebApi.Models.Login) on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 20:11:34.665 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-08 20:11:34.687 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi) in 970.6275ms
+2026-12-08 20:11:34.689 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 20:11:34.694 [INF] HTTP POST /api/hl7/login responded 200 in 1114.1988 ms
+2026-12-08 20:11:34.701 [INF] Request finished HTTP/1.1 POST https://localhost:7178/api/hl7/login - 200 null application/json; charset=utf-8 1178.4214ms
+2026-12-08 20:11:35.573 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/send - application/hl7-v2; charset=utf-8 22555
+2026-12-08 20:11:35.660 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Send (HL7FuseWebApi)'
+2026-12-08 20:11:35.674 [INF] Route matched with {action = "Send", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Send(System.String) on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 20:11:38.084 [INF] Ricevuto messaggio HL7 di 22555 caratteri
+2026-12-08 20:11:43.887 [WRN] Config exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 20:12:23.819 [INF] Executing BadRequestObjectResult, writing value of type 'System.String'.
+2026-12-08 20:12:23.824 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Send (HL7FuseWebApi) in 48146.5406ms
+2026-12-08 20:12:23.826 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Send (HL7FuseWebApi)'
+2026-12-08 20:12:23.828 [INF] HTTP POST /api/hl7/send responded 400 in 48249.1341 ms
+2026-12-08 20:12:23.832 [INF] Request finished HTTP/1.1 POST https://localhost:7178/api/hl7/send - 400 null text/plain; charset=utf-8 48258.2489ms
+2026-12-08 20:13:05.292 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/login - application/x-www-form-urlencoded 193
+2026-12-08 20:13:05.300 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 20:13:05.302 [INF] Route matched with {action = "Login", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(HL7FuseWebApi.Models.Login) on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 20:13:06.226 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-08 20:13:06.229 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi) in 924.5603ms
+2026-12-08 20:13:06.231 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 20:13:06.232 [INF] HTTP POST /api/hl7/login responded 200 in 936.0125 ms
+2026-12-08 20:13:06.234 [INF] Request finished HTTP/1.1 POST https://localhost:7178/api/hl7/login - 200 null application/json; charset=utf-8 942.0061ms
+2026-12-08 20:13:07.048 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/send - application/hl7-v2; charset=utf-8 22555
+2026-12-08 20:13:07.055 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Send (HL7FuseWebApi)'
+2026-12-08 20:13:07.058 [INF] Route matched with {action = "Send", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Send(System.String) on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 20:13:14.503 [INF] Ricevuto messaggio HL7 di 22555 caratteri
+2026-12-08 20:13:16.315 [WRN] Config exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 20:13:50.780 [INF] Executing BadRequestObjectResult, writing value of type 'System.String'.
+2026-12-08 20:13:50.784 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Send (HL7FuseWebApi) in 43723.3352ms
+2026-12-08 20:13:50.786 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Send (HL7FuseWebApi)'
+2026-12-08 20:13:50.788 [INF] HTTP POST /api/hl7/send responded 400 in 43734.7847 ms
+2026-12-08 20:13:50.791 [INF] Request finished HTTP/1.1 POST https://localhost:7178/api/hl7/send - 400 null text/plain; charset=utf-8 43742.6708ms
+2026-12-08 20:14:19.914 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/login - application/x-www-form-urlencoded 193
+2026-12-08 20:14:19.919 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 20:14:19.921 [INF] Route matched with {action = "Login", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(HL7FuseWebApi.Models.Login) on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 20:14:20.454 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-08 20:14:20.457 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi) in 533.7783ms
+2026-12-08 20:14:20.460 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 20:14:20.462 [INF] HTTP POST /api/hl7/login responded 200 in 543.1606 ms
+2026-12-08 20:14:20.465 [INF] Request finished HTTP/1.1 POST https://localhost:7178/api/hl7/login - 200 null application/json; charset=utf-8 550.5594ms
+2026-12-08 20:14:21.438 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/send - application/hl7-v2; charset=utf-8 22555
+2026-12-08 20:14:21.443 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Send (HL7FuseWebApi)'
+2026-12-08 20:14:21.445 [INF] Route matched with {action = "Send", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Send(System.String) on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 20:14:36.468 [INF] Ricevuto messaggio HL7 di 22555 caratteri
+2026-12-08 20:14:39.870 [WRN] Config exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 20:15:00.017 [INF] Executing BadRequestObjectResult, writing value of type 'System.String'.
+2026-12-08 20:15:00.023 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Send (HL7FuseWebApi) in 38575.6091ms
+2026-12-08 20:15:00.027 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Send (HL7FuseWebApi)'
+2026-12-08 20:15:00.029 [INF] HTTP POST /api/hl7/send responded 400 in 38586.9151 ms
+2026-12-08 20:15:00.031 [INF] Request finished HTTP/1.1 POST https://localhost:7178/api/hl7/send - 400 null text/plain; charset=utf-8 38593.8461ms
+2026-12-08 20:15:28.626 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/login - application/x-www-form-urlencoded 193
+2026-12-08 20:15:28.630 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 20:15:28.633 [INF] Route matched with {action = "Login", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(HL7FuseWebApi.Models.Login) on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 20:15:29.465 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-08 20:15:29.468 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi) in 833.1762ms
+2026-12-08 20:15:29.471 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 20:15:29.472 [INF] HTTP POST /api/hl7/login responded 200 in 841.3871 ms
+2026-12-08 20:15:29.474 [INF] Request finished HTTP/1.1 POST https://localhost:7178/api/hl7/login - 200 null application/json; charset=utf-8 847.7312ms
+2026-12-08 20:15:30.434 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/send - application/hl7-v2; charset=utf-8 22555
+2026-12-08 20:15:30.440 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Send (HL7FuseWebApi)'
+2026-12-08 20:15:30.441 [INF] Route matched with {action = "Send", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Send(System.String) on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 20:15:32.922 [INF] Ricevuto messaggio HL7 di 22555 caratteri
+2026-12-08 20:15:34.566 [WRN] Config exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 20:16:44.084 [INF] Executing BadRequestObjectResult, writing value of type 'System.String'.
+2026-12-08 20:16:44.118 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Send (HL7FuseWebApi) in 73674.4436ms
+2026-12-08 20:16:44.125 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Send (HL7FuseWebApi)'
+2026-12-08 20:16:44.127 [INF] HTTP POST /api/hl7/send responded 400 in 73687.6682 ms
+2026-12-08 20:16:44.129 [INF] Request finished HTTP/1.1 POST https://localhost:7178/api/hl7/send - 400 null text/plain; charset=utf-8 73694.7962ms
+2026-12-08 20:17:09.454 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/login - application/x-www-form-urlencoded 193
+2026-12-08 20:17:09.459 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 20:17:09.460 [INF] Route matched with {action = "Login", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(HL7FuseWebApi.Models.Login) on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 20:17:10.919 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-08 20:17:10.922 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi) in 1460.1859ms
+2026-12-08 20:17:10.924 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Login (HL7FuseWebApi)'
+2026-12-08 20:17:10.926 [INF] HTTP POST /api/hl7/login responded 200 in 1467.8361 ms
+2026-12-08 20:17:10.929 [INF] Request finished HTTP/1.1 POST https://localhost:7178/api/hl7/login - 200 null application/json; charset=utf-8 1475.063ms
+2026-12-08 20:17:11.404 [INF] Request starting HTTP/1.1 POST https://localhost:7178/api/hl7/send - application/hl7-v2; charset=utf-8 22555
+2026-12-08 20:17:11.409 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Send (HL7FuseWebApi)'
+2026-12-08 20:17:11.410 [INF] Route matched with {action = "Send", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Send(System.String) on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 20:17:12.684 [INF] Ricevuto messaggio HL7 di 22555 caratteri
+2026-12-08 20:17:14.032 [WRN] Config exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 20:24:46.302 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-08 20:24:46.924 [INF] Now listening on: https://localhost:7178
+2026-12-08 20:24:46.927 [INF] Now listening on: http://localhost:5167
+2026-12-08 20:24:46.988 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 20:24:46.990 [INF] Hosting environment: Development
+2026-12-08 20:24:46.992 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-08 20:27:38.892 [INF] Request starting HTTP/1.1 GET http://localhost:5167/api/hl7/test - null null
+2026-12-08 20:27:38.959 [INF] HTTP GET /api/hl7/test responded 307 in 3.5935 ms
+2026-12-08 20:27:38.967 [INF] Request finished HTTP/1.1 GET http://localhost:5167/api/hl7/test - 307 0 null 85.4523ms
+2026-12-08 20:27:38.984 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 20:27:39.035 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 20:27:39.074 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 20:27:44.280 [WRN] Config exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 20:36:02.099 [WRN] Config exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 21:28:56.821 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-08 21:28:57.899 [INF] Now listening on: https://localhost:7178
+2026-12-08 21:28:57.908 [INF] Now listening on: http://localhost:5167
+2026-12-08 21:28:57.998 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 21:28:58.001 [INF] Hosting environment: Development
+2026-12-08 21:28:58.003 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-08 21:29:46.370 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 21:29:47.027 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 21:29:47.428 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 21:29:54.778 [WRN] Config exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 21:30:19.554 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2026-12-08 21:30:19.578 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi) in 31653.0593ms
+2026-12-08 21:30:19.589 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 21:30:19.599 [ERR] HTTP GET /api/hl7/test responded 500 in 32964.6807 ms
+2026-12-08 21:30:19.616 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 500 null application/json; charset=utf-8 33279.6558ms
+2026-12-08 21:30:22.637 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 21:30:22.661 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 21:30:22.665 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 21:30:27.177 [WRN] Config exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 21:30:34.249 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2026-12-08 21:30:34.252 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi) in 11579.6461ms
+2026-12-08 21:30:34.265 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 21:30:34.282 [ERR] HTTP GET /api/hl7/test responded 500 in 11628.4977 ms
+2026-12-08 21:30:34.287 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 500 null application/json; charset=utf-8 11650.1116ms
+2026-12-08 21:30:44.916 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 21:30:44.931 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 21:30:44.933 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 21:30:57.446 [WRN] Config exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 21:32:04.342 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2026-12-08 21:32:04.348 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi) in 79407.5494ms
+2026-12-08 21:32:04.382 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 21:32:04.383 [ERR] HTTP GET /api/hl7/test responded 500 in 79458.4073 ms
+2026-12-08 21:32:04.420 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 500 null application/json; charset=utf-8 79504.5247ms
+2026-12-08 21:34:18.773 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 21:34:18.782 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 21:34:18.812 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 21:34:26.738 [WRN] Config exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 21:36:14.559 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2026-12-08 21:36:14.563 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi) in 115745.1644ms
+2026-12-08 21:36:14.566 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 21:36:14.567 [ERR] HTTP GET /api/hl7/test responded 500 in 115786.0375 ms
+2026-12-08 21:36:14.570 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 500 null application/json; charset=utf-8 115796.9225ms
+2026-12-08 21:42:34.737 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-08 21:42:35.654 [INF] Now listening on: https://localhost:7178
+2026-12-08 21:42:35.658 [INF] Now listening on: http://localhost:5167
+2026-12-08 21:42:35.738 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 21:42:35.741 [INF] Hosting environment: Development
+2026-12-08 21:42:35.743 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-08 21:42:40.601 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 21:42:40.737 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 21:42:40.795 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 21:42:47.565 [WRN] Config exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 21:43:58.137 [INF] Comando da: C:\Program Files\InITeC\Mdl HL7\InITeC.Mdl.Synk.Doc.In.HL7.dll | HL7Fuse da: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7Fuse.Services.dll (v1.2.14.0)
+2026-12-08 21:44:13.673 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2026-12-08 21:44:13.688 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi) in 92882.0612ms
+2026-12-08 21:44:13.691 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 21:44:13.696 [ERR] HTTP GET /api/hl7/test responded 500 in 93037.9192 ms
+2026-12-08 21:44:13.704 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 500 null application/json; charset=utf-8 93114.5426ms
+2026-12-08 21:48:23.386 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-08 21:48:24.172 [INF] Now listening on: https://localhost:7178
+2026-12-08 21:48:24.176 [INF] Now listening on: http://localhost:5167
+2026-12-08 21:48:24.258 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 21:48:24.261 [INF] Hosting environment: Development
+2026-12-08 21:48:24.263 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-08 21:48:39.440 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 21:48:39.606 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 21:48:39.660 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 21:48:43.567 [WRN] Config exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 21:49:30.425 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2026-12-08 21:49:30.441 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi) in 50769.6387ms
+2026-12-08 21:49:30.447 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 21:49:30.452 [ERR] HTTP GET /api/hl7/test responded 500 in 50931.5662 ms
+2026-12-08 21:49:30.464 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 500 null application/json; charset=utf-8 51034.0088ms
+2026-12-08 21:49:34.182 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 21:49:34.196 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 21:49:34.198 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 21:49:40.580 [WRN] Config exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 21:50:30.841 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2026-12-08 21:50:30.844 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi) in 56644.3968ms
+2026-12-08 21:50:30.846 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 21:50:30.847 [ERR] HTTP GET /api/hl7/test responded 500 in 56654.9615 ms
+2026-12-08 21:50:30.850 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 500 null application/json; charset=utf-8 56668.0853ms
+2026-12-08 21:50:35.913 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 21:50:35.921 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 21:50:35.923 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 21:50:41.883 [WRN] Config exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 21:53:44.200 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2026-12-08 21:53:44.202 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi) in 188276.346ms
+2026-12-08 21:53:44.206 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 21:53:44.207 [ERR] HTTP GET /api/hl7/test responded 500 in 188288.6988 ms
+2026-12-08 21:53:44.211 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 500 null application/json; charset=utf-8 188297.5872ms
+2026-12-08 21:53:46.348 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 21:53:46.353 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 21:53:46.356 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 21:54:03.556 [WRN] Config exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 21:58:05.632 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-08 21:58:06.564 [INF] Now listening on: https://localhost:7178
+2026-12-08 21:58:06.568 [INF] Now listening on: http://localhost:5167
+2026-12-08 21:58:06.676 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 21:58:06.677 [INF] Hosting environment: Development
+2026-12-08 21:58:06.679 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-08 21:58:28.793 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 21:58:28.890 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 21:58:28.926 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 21:58:32.561 [WRN] Config exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 22:02:23.308 [INF] Executing BadRequestObjectResult, writing value of type 'System.String'.
+2026-12-08 22:02:23.361 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi) in 234389.7661ms
+2026-12-08 22:02:23.365 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 22:02:23.375 [INF] HTTP GET /api/hl7/test responded 400 in 234534.5583 ms
+2026-12-08 22:02:23.383 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 400 null application/json; charset=utf-8 234599.1303ms
+2026-12-08 22:02:28.412 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 22:02:28.426 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 22:02:28.428 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 22:02:54.494 [WRN] Config exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 22:17:55.337 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-08 22:17:56.224 [INF] Now listening on: https://localhost:7178
+2026-12-08 22:17:56.227 [INF] Now listening on: http://localhost:5167
+2026-12-08 22:17:56.397 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 22:17:56.400 [INF] Hosting environment: Development
+2026-12-08 22:17:56.405 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-08 22:18:08.859 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 22:18:09.122 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 22:18:09.198 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 22:18:14.536 [WRN] Config exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 22:18:34.647 [INF] Executing BadRequestObjectResult, writing value of type 'System.String'.
+2026-12-08 22:18:34.661 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi) in 25454.6926ms
+2026-12-08 22:18:34.665 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 22:18:34.670 [INF] HTTP GET /api/hl7/test responded 400 in 25714.8654 ms
+2026-12-08 22:18:34.681 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 400 null application/json; charset=utf-8 25839.1648ms
+2026-12-08 22:18:37.225 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 22:18:37.238 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 22:18:37.240 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 22:18:38.827 [WRN] Config exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 22:26:20.881 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-08 22:26:22.035 [INF] Now listening on: https://localhost:7178
+2026-12-08 22:26:22.038 [INF] Now listening on: http://localhost:5167
+2026-12-08 22:26:22.353 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 22:26:22.355 [INF] Hosting environment: Development
+2026-12-08 22:26:22.357 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-08 22:26:27.698 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 22:26:27.835 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 22:26:27.899 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 22:27:07.715 [WRN] Config exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 22:34:15.519 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-08 22:34:16.113 [INF] Now listening on: https://localhost:7178
+2026-12-08 22:34:16.116 [INF] Now listening on: http://localhost:5167
+2026-12-08 22:34:16.175 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 22:34:16.177 [INF] Hosting environment: Development
+2026-12-08 22:34:16.178 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-08 22:34:40.350 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 22:34:40.495 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 22:34:40.542 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 22:34:44.279 [WRN] Config exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 22:35:30.081 [INF] Executing BadRequestObjectResult, writing value of type 'System.String'.
+2026-12-08 22:35:30.097 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi) in 49543.4462ms
+2026-12-08 22:35:30.101 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 22:35:30.105 [INF] HTTP GET /api/hl7/test responded 400 in 49696.5161 ms
+2026-12-08 22:35:30.115 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 400 null application/json; charset=utf-8 49769.5378ms
+2026-12-08 22:35:32.053 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 22:35:32.066 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 22:35:32.068 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 22:35:32.802 [WRN] Config exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 22:41:32.916 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-08 22:41:34.174 [INF] Now listening on: https://localhost:7178
+2026-12-08 22:41:34.177 [INF] Now listening on: http://localhost:5167
+2026-12-08 22:41:34.505 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 22:41:34.509 [INF] Hosting environment: Development
+2026-12-08 22:41:34.511 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-08 22:41:34.572 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 22:41:34.712 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 22:41:34.769 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 22:41:43.696 [WRN] Config exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 22:46:35.246 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-08 22:46:36.145 [INF] Now listening on: https://localhost:7178
+2026-12-08 22:46:36.172 [INF] Now listening on: http://localhost:5167
+2026-12-08 22:46:36.274 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 22:46:36.298 [INF] Hosting environment: Development
+2026-12-08 22:46:36.300 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-08 22:46:50.566 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 22:46:50.666 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 22:46:50.708 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 22:46:59.922 [WRN] Config exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 22:49:15.846 [INF] Executing BadRequestObjectResult, writing value of type 'System.String'.
+2026-12-08 22:49:15.857 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi) in 145140.5787ms
+2026-12-08 22:49:15.862 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 22:49:15.871 [INF] HTTP GET /api/hl7/test responded 400 in 145255.1115 ms
+2026-12-08 22:49:15.880 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 400 null application/json; charset=utf-8 145324.9672ms
+2026-12-08 22:49:17.855 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 22:49:17.867 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 22:49:17.869 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 22:49:24.850 [WRN] Config exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 22:56:07.249 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-08 22:56:07.878 [INF] Now listening on: https://localhost:7178
+2026-12-08 22:56:07.881 [INF] Now listening on: http://localhost:5167
+2026-12-08 22:56:07.970 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 22:56:07.973 [INF] Hosting environment: Development
+2026-12-08 22:56:07.975 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-08 22:56:08.816 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 22:56:09.007 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 22:56:09.095 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 22:56:12.872 [WRN] Config exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 22:56:22.573 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-08 22:56:23.755 [INF] Now listening on: https://localhost:7178
+2026-12-08 22:56:23.758 [INF] Now listening on: http://localhost:5167
+2026-12-08 22:56:23.869 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 22:56:23.873 [INF] Hosting environment: Development
+2026-12-08 22:56:23.875 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-08 22:56:32.679 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 22:56:32.793 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 22:56:32.836 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 22:56:42.349 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-08 22:56:43.241 [INF] Now listening on: https://localhost:7178
+2026-12-08 22:56:43.255 [INF] Now listening on: http://localhost:5167
+2026-12-08 22:56:43.443 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 22:56:43.457 [INF] Hosting environment: Development
+2026-12-08 22:56:43.460 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-08 22:56:53.206 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 22:56:53.325 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 22:56:53.365 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 22:56:56.908 [WRN] Config exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 22:57:30.931 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-08 22:57:31.872 [INF] Now listening on: https://localhost:7178
+2026-12-08 22:57:31.877 [INF] Now listening on: http://localhost:5167
+2026-12-08 22:57:31.990 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 22:57:31.992 [INF] Hosting environment: Development
+2026-12-08 22:57:31.994 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-08 22:57:42.225 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 22:57:42.339 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 22:57:42.381 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 22:57:45.328 [WRN] Config exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 23:00:07.684 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-08 23:00:08.440 [INF] Now listening on: https://localhost:7178
+2026-12-08 23:00:08.444 [INF] Now listening on: http://localhost:5167
+2026-12-08 23:00:08.553 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 23:00:08.556 [INF] Hosting environment: Development
+2026-12-08 23:00:08.558 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-08 23:00:17.913 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 23:00:18.145 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 23:00:18.229 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 23:00:22.506 [WRN] Config exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 23:00:42.089 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2026-12-08 23:00:42.103 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi) in 23864.0222ms
+2026-12-08 23:00:42.106 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 23:00:42.111 [ERR] HTTP GET /api/hl7/test responded 500 in 24090.1425 ms
+2026-12-08 23:00:42.122 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 500 null application/json; charset=utf-8 24223.8811ms
+2026-12-08 23:01:32.064 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-08 23:01:33.168 [INF] Now listening on: https://localhost:7178
+2026-12-08 23:01:33.171 [INF] Now listening on: http://localhost:5167
+2026-12-08 23:01:33.286 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 23:01:33.289 [INF] Hosting environment: Development
+2026-12-08 23:01:33.292 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi

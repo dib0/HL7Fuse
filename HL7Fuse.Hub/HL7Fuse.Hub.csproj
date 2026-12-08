@@ -3,7 +3,7 @@
     <TargetFrameworks>net48;net8.0;net10.0</TargetFrameworks>
     <OutputType>Library</OutputType>
     <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
-    <AssemblyFileVersion>1.2.13.0</AssemblyFileVersion>
+    <AssemblyFileVersion>1.2.14.0</AssemblyFileVersion>
     <FileVersion>$(AssemblyFileVersion)</FileVersion>
     <AssemblyVersion>$(AssemblyFileVersion)</AssemblyVersion>
     <AssemblyInformationalVersion>$(AssemblyFileVersion)</AssemblyInformationalVersion>
@@ -31,9 +31,7 @@
     <PackageReference Include="System.Configuration.ConfigurationManager" Version="10.0.12" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="nhapi">
-      <Version>3.2.4</Version>
-    </PackageReference>
+    <PackageReference Include="nhapi" Version="3.2.3" />
     <PackageReference Include="NHapiTools">
       <Version>2.0.6</Version>
     </PackageReference>

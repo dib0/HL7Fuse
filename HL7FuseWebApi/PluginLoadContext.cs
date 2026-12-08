@@ -38,10 +38,13 @@ namespace HL7FuseWebApi
 
         protected override Assembly? Load(AssemblyName assemblyName)
         {
-            // Forza il caricamento dal contesto Default della Web API per tutti i tipi del contratto
-            if (assemblyName.Name != null && _sharedAssemblies.Contains(assemblyName.Name))
+            // Forza l'uso degli assembly già caricati dall'applicazione principale
+            if (assemblyName.Name != null && (
+                assemblyName.Name.StartsWith("HL7Fuse") ||
+                assemblyName.Name.StartsWith("NHapi") ||
+                assemblyName.Name.StartsWith("SuperSocket")))
             {
-                return null;
+                return null; // Delega a AssemblyLoadContext.Default
             }
 
             string? assemblyPath = _resolver.ResolveAssemblyToPath(assemblyName);

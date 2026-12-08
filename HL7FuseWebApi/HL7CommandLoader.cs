@@ -32,7 +32,7 @@ namespace HL7FuseWebApi
             string? assemblyName = configuration["commandAssemblies:assembly"];
             logger.LogDebug($"commandAssemblies: {assemblyName}");
             if (string.IsNullOrWhiteSpace(assemblyName))
-                throw new ArgumentException("Configurazione 'commandAssemblies:assembly' mancante.", nameof(configuration));
+                throw new MissingFieldException("Configurazione 'commandAssemblies:assembly' mancante.", nameof(configuration));
             if (message == null)
                 throw new ArgumentNullException(nameof(message));
             string? folderPlugIn = configuration["commandAssemblies:folder"];
@@ -46,7 +46,7 @@ namespace HL7FuseWebApi
             logger.LogDebug($"percorsoDll: {percorsoDll}");
 
             if (!System.IO.File.Exists(percorsoDll))
-                throw new ArgumentNullException($"File DLL {percorsoDll} non trovato al percorso specificato.");
+                throw new MissingFieldException($"File DLL {percorsoDll} non trovato al percorso specificato.");
             logger.LogDebug($"dll trovata: {percorsoDll}");
 
             // 1. Estrae MSH-12 tramite NHapi (es. "2.5" -> "V25.")

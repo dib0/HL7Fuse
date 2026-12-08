@@ -48,6 +48,25 @@ public class HL7Controller : ControllerBase
 
             if (commandInstance == null)
                 return StatusCode(500, $"Nessuna classe trovata in gradi di getire il mesasggio.");
+
+            HL7Fuse.Services.Protocol.HL7RequestInfo hL7RequestInfo = new HL7Fuse.Services.Protocol.HL7RequestInfo()
+            {
+                ErrorMessage = null,
+                Key = Guid.NewGuid().ToString(),
+                Message = hl7ToProcessMessage
+            };
+            commandInstance.ExecuteCommand(null, hL7RequestInfo);
+
+            if (hL7RequestInfo.WasUnknownRequest)
+                return BadRequest("Was Unknown HL7 Request");
+            if (!String.IsNullOrEmpty(hL7RequestInfo.ErrorMessage))
+                return BadRequest($"Errore grave: {hL7RequestInfo.ErrorMessage}");
+            if (hL7RequestInfo?.ResponseMessage==null)
+                return BadRequest($"Errore grave, ResponseMessage is null");
+            return Ok(new
+            {
+                ResponseMessage = parser.Encode(hL7RequestInfo.ResponseMessage)
+            });
         }
         catch (Exception ex)
         {
@@ -144,6 +163,8 @@ public class HL7Controller : ControllerBase
                 return BadRequest("Was Unknown HL7 Request");
             if (!String.IsNullOrEmpty(hL7RequestInfo.ErrorMessage))
                 return BadRequest($"Errore grave: {hL7RequestInfo.ErrorMessage}");
+            if (hL7RequestInfo?.ResponseMessage == null)
+                return BadRequest($"Errore grave, ResponseMessage is null");
             // Qui inserirai la tua logica di parsing o inoltro del messaggio HL7
             await Task.CompletedTask;
             //return Ok(new
