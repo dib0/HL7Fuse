@@ -47,16 +47,16 @@ public class HL7Controller : ControllerBase
             commandInstance = HL7CommandLoader.CaricaComandoPerVersione<ICommand<MLLPSession, HL7RequestInfo>>(_logger, _configuration, _environment, hl7ToProcessMessage, out strConfigExist);
 
             if (commandInstance == null)
-                return NotFound($"Nessuna classe trovata in gradi di getire il mesasggio.");
+                return StatusCode(500, $"Nessuna classe trovata in gradi di getire il mesasggio.");
         }
         catch (Exception ex)
         {
-            return StatusCode(500, $"Error  {ex.Message} in test get method.");
+            return StatusCode(500, $"Error  {ex.GetHL7FuseInnerMostException().Message} in test get method.");
         }   
 
         return Ok(new
         {
-            strConfigExist = strConfigExist,
+            ConfigExist = strConfigExist,
             targetType = $"targetType={commandInstance.Name}",
             message = "Test completato con successo."
         });
@@ -128,7 +128,7 @@ public class HL7Controller : ControllerBase
             ICommand<MLLPSession, HL7RequestInfo> commandInstance = HL7CommandLoader.CaricaComandoPerVersione<ICommand<MLLPSession, HL7RequestInfo>>(_logger, _configuration, _environment, hl7ToProcessMessage, out strConfigExist);
 
             if (commandInstance == null)
-                return NotFound($"Nessuna classe trovata in gradi di getire il mesasggio.");
+                return StatusCode(500, $"Nessuna classe trovata in gradi di getire il mesasggio.");
 
             HL7RequestInfo hL7RequestInfo = new HL7RequestInfo()
             {
@@ -156,7 +156,7 @@ public class HL7Controller : ControllerBase
         }
         catch (Exception ex)
         {
-            return BadRequest($"Sever error {ex.Message}.");
+            return BadRequest($"Sever error {ex.GetHL7FuseInnerMostException().Message}.");
         }
     }
 }

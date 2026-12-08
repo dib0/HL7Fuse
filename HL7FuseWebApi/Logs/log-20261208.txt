@@ -1,0 +1,176 @@
+2026-12-08 09:50:01.003 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-08 09:50:02.507 [INF] Now listening on: https://localhost:7178
+2026-12-08 09:50:02.559 [INF] Now listening on: http://localhost:5167
+2026-12-08 09:50:02.710 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 09:50:02.717 [INF] Hosting environment: Development
+2026-12-08 09:50:02.731 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-08 09:50:44.769 [INF] Request starting HTTP/1.1 GET http://localhost:5167/api/hl7/test - null null
+2026-12-08 09:50:45.039 [INF] HTTP GET /api/hl7/test responded 307 in 3.7165 ms
+2026-12-08 09:50:45.051 [INF] Request finished HTTP/1.1 GET http://localhost:5167/api/hl7/test - 307 0 null 297.9896ms
+2026-12-08 09:50:45.074 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 09:50:45.215 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 09:50:45.280 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 09:51:19.136 [WRN] strConfig does not exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\HL7FuseWebApi.dll.config
+2026-12-08 09:54:06.553 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-08 09:54:07.209 [INF] Now listening on: https://localhost:7178
+2026-12-08 09:54:07.212 [INF] Now listening on: http://localhost:5167
+2026-12-08 09:54:07.272 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 09:54:07.274 [INF] Hosting environment: Development
+2026-12-08 09:54:07.276 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-08 09:54:07.841 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 09:54:08.070 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 09:54:08.108 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 09:54:10.445 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 09:54:10.458 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 09:54:10.461 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 09:54:12.595 [WRN] Config does not exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\HL7FuseWebApi.dll.config
+2026-12-08 09:54:12.595 [WRN] Config does not exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\HL7FuseWebApi.dll.config
+2026-12-08 09:54:28.332 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-08 09:54:29.020 [INF] Now listening on: https://localhost:7178
+2026-12-08 09:54:29.025 [INF] Now listening on: http://localhost:5167
+2026-12-08 09:54:29.364 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 09:54:29.365 [INF] Hosting environment: Development
+2026-12-08 09:54:29.367 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-08 09:54:32.627 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 09:54:32.819 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 09:54:32.859 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 09:54:35.144 [WRN] Config does not exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\HL7FuseWebApi.dll.config
+2026-12-08 14:43:19.044 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-08 14:43:19.707 [INF] Now listening on: https://localhost:7178
+2026-12-08 14:43:19.710 [INF] Now listening on: http://localhost:5167
+2026-12-08 14:43:19.772 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 14:43:19.774 [INF] Hosting environment: Development
+2026-12-08 14:43:19.776 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-08 14:43:31.723 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-08 14:43:32.688 [INF] Now listening on: https://localhost:7178
+2026-12-08 14:43:32.692 [INF] Now listening on: http://localhost:5167
+2026-12-08 14:43:32.944 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 14:43:32.946 [INF] Hosting environment: Development
+2026-12-08 14:43:32.947 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-08 14:43:50.524 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 14:43:50.748 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 14:43:50.798 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 14:44:01.706 [WRN] Config does not exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\HL7FuseWebApi.dll.config
+2026-12-08 14:45:34.524 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-08 14:45:34.538 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi) in 103732.7024ms
+2026-12-08 14:45:34.541 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 14:45:34.546 [INF] HTTP GET /api/hl7/test responded 200 in 103867.1371 ms
+2026-12-08 14:45:34.556 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 200 null application/json; charset=utf-8 104044.3387ms
+2026-12-08 14:45:34.592 [INF] Request starting HTTP/2 GET https://localhost:7178/favicon.ico - null null
+2026-12-08 14:45:34.600 [INF] HTTP GET /favicon.ico responded 404 in 2.6606 ms
+2026-12-08 14:45:34.602 [INF] Request finished HTTP/2 GET https://localhost:7178/favicon.ico - 404 0 null 10.1428ms
+2026-12-08 14:45:34.606 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7178/favicon.ico, Response status code: 404
+2026-12-08 14:46:34.449 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 14:46:34.464 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 14:46:34.466 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 14:46:39.141 [WRN] Config does not exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\HL7FuseWebApi.dll.config
+2026-12-08 15:23:55.950 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-08 15:23:56.598 [INF] Now listening on: https://localhost:7178
+2026-12-08 15:23:56.601 [INF] Now listening on: http://localhost:5167
+2026-12-08 15:23:56.662 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 15:23:56.664 [INF] Hosting environment: Development
+2026-12-08 15:23:56.665 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-08 15:24:03.993 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 15:24:04.221 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 15:24:04.280 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 15:24:15.185 [WRN] Config does not exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\HL7FuseWebApi.dll.config
+2026-12-08 15:26:14.786 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2026-12-08 15:26:14.797 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi) in 130508.0412ms
+2026-12-08 15:26:14.800 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 15:26:14.803 [ERR] HTTP GET /api/hl7/test responded 500 in 130649.3720 ms
+2026-12-08 15:26:14.808 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 500 null application/json; charset=utf-8 130826.4477ms
+2026-12-08 15:26:42.921 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 15:26:42.937 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 15:26:42.938 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 15:26:49.007 [WRN] Config does not exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\HL7FuseWebApi.dll.config
+2026-12-08 15:41:14.446 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-08 15:41:14.973 [INF] Now listening on: https://localhost:7178
+2026-12-08 15:41:14.976 [INF] Now listening on: http://localhost:5167
+2026-12-08 15:41:15.038 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 15:41:15.040 [INF] Hosting environment: Development
+2026-12-08 15:41:15.043 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-08 15:41:20.682 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 15:41:20.842 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 15:41:20.881 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 15:41:26.959 [WRN] Config does not exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\HL7FuseWebApi.dll.config
+2026-12-08 15:42:04.183 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-08 15:42:04.201 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi) in 43312.108ms
+2026-12-08 15:42:04.204 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 15:42:04.209 [INF] HTTP GET /api/hl7/test responded 200 in 43414.8681 ms
+2026-12-08 15:42:04.220 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 200 null application/json; charset=utf-8 43545.3443ms
+2026-12-08 15:42:37.664 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 15:42:37.679 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 15:42:37.681 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 15:42:40.023 [WRN] Config does not exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\HL7FuseWebApi.dll.config
+2026-12-08 15:42:43.497 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-08 15:42:43.499 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi) in 5816.2058ms
+2026-12-08 15:42:43.501 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 15:42:43.503 [INF] HTTP GET /api/hl7/test responded 200 in 5825.8775 ms
+2026-12-08 15:42:43.506 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 200 null application/json; charset=utf-8 5841.9174ms
+2026-12-08 15:42:45.849 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 15:42:45.857 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 15:42:45.858 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 15:42:47.141 [WRN] Config does not exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\HL7FuseWebApi.dll.config
+2026-12-08 15:48:30.680 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-08 15:48:30.684 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi) in 344825.8409ms
+2026-12-08 15:48:30.686 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 15:48:30.688 [INF] HTTP GET /api/hl7/test responded 200 in 344835.0780 ms
+2026-12-08 15:48:30.691 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 200 null application/json; charset=utf-8 344842.9877ms
+2026-12-08 15:48:45.183 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 15:48:45.194 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 15:48:45.208 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 15:50:39.798 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-08 15:50:39.801 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi) in 114590.7316ms
+2026-12-08 15:50:39.803 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 15:50:39.804 [INF] HTTP GET /api/hl7/test responded 200 in 114611.1934 ms
+2026-12-08 15:50:39.807 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 200 null application/json; charset=utf-8 114624.6549ms
+2026-12-08 15:52:04.119 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-08 15:52:04.957 [INF] Now listening on: https://localhost:7178
+2026-12-08 15:52:04.960 [INF] Now listening on: http://localhost:5167
+2026-12-08 15:52:05.263 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 15:52:05.265 [INF] Hosting environment: Development
+2026-12-08 15:52:05.267 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-08 15:53:12.190 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 15:53:12.355 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 15:53:12.393 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 15:53:20.047 [WRN] Config does not exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 15:57:03.086 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-08 15:57:03.624 [INF] Now listening on: https://localhost:7178
+2026-12-08 15:57:03.627 [INF] Now listening on: http://localhost:5167
+2026-12-08 15:57:03.684 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 15:57:03.686 [INF] Hosting environment: Development
+2026-12-08 15:57:03.688 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-08 15:57:07.487 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 15:57:07.656 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 15:57:07.688 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 15:59:13.756 [WRN] Config does not exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 16:15:53.087 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-08 16:15:53.765 [INF] Now listening on: https://localhost:7178
+2026-12-08 16:15:53.769 [INF] Now listening on: http://localhost:5167
+2026-12-08 16:15:54.089 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 16:15:54.091 [INF] Hosting environment: Development
+2026-12-08 16:15:54.092 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-08 16:15:59.224 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 16:15:59.390 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 16:15:59.420 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 16:16:01.283 [WRN] Config does not exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 16:16:21.399 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2026-12-08 16:16:21.411 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi) in 21983.5665ms
+2026-12-08 16:16:21.414 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 16:16:21.419 [ERR] HTTP GET /api/hl7/test responded 500 in 22073.3040 ms
+2026-12-08 16:16:21.429 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 500 null application/json; charset=utf-8 22210.2068ms
+2026-12-08 16:18:12.450 [INF] User profile is available. Using 'C:\Users\Fabio.Borghi.INITEC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-08 16:18:13.213 [INF] Now listening on: https://localhost:7178
+2026-12-08 16:18:13.216 [INF] Now listening on: http://localhost:5167
+2026-12-08 16:18:13.296 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 16:18:13.298 [INF] Hosting environment: Development
+2026-12-08 16:18:13.299 [INF] Content root path: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi
+2026-12-08 16:18:34.710 [INF] Request starting HTTP/2 GET https://localhost:7178/api/hl7/test - null null
+2026-12-08 16:18:34.912 [INF] Executing endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 16:18:34.951 [INF] Route matched with {action = "Test", controller = "HL7"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Test() on controller HL7FuseWebApi.Controllers.HL7Controller (HL7FuseWebApi).
+2026-12-08 16:18:40.091 [WRN] Config exists: C:\Dati\GitHub\HL7Fuse\HL7FuseWebApi\bin\Debug\net10.0\HL7FuseWebApi.dll.config
+2026-12-08 16:18:49.351 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-08 16:18:49.367 [INF] Executed action HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi) in 14409.2312ms
+2026-12-08 16:18:49.371 [INF] Executed endpoint 'HL7FuseWebApi.Controllers.HL7Controller.Test (HL7FuseWebApi)'
+2026-12-08 16:18:49.376 [INF] HTTP GET /api/hl7/test responded 200 in 14530.8611 ms
+2026-12-08 16:18:49.385 [INF] Request finished HTTP/2 GET https://localhost:7178/api/hl7/test - 200 null application/json; charset=utf-8 14681.0237ms

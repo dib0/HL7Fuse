@@ -21,15 +21,13 @@ namespace HL7FuseWebApi
             ILogger logger, IConfiguration configuration, IWebHostEnvironment environment, IMessage message, out String strConfigExist)
             where TCommand : class, ICommand
         {
-            String strConfig = System.IO.Path.Combine(environment.ContentRootPath, $"{environment.ApplicationName}.dll.config");
+            String strConfig = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, $"{environment.ApplicationName}.dll.config");
             strConfigExist = String.Empty;
             if (!System.IO.File.Exists(strConfig))
-            {
-                strConfigExist = $"strConfig does not exists: {strConfig}";
-                logger.LogWarning(strConfigExist);
-            }
+                strConfigExist = $"Config does not exists: {strConfig}";
             else
-                logger.LogDebug($"{strConfigExist} exits");
+                strConfigExist = $"Config exists: {strConfig}";
+            logger.LogWarning(strConfigExist);
             // 1. Legge il nome dell'assembly da appsettings.json
             string? assemblyName = configuration["commandAssemblies:assembly"];
             logger.LogDebug($"commandAssemblies: {assemblyName}");
@@ -37,8 +35,14 @@ namespace HL7FuseWebApi
                 throw new ArgumentException("Configurazione 'commandAssemblies:assembly' mancante.", nameof(configuration));
             if (message == null)
                 throw new ArgumentNullException(nameof(message));
-
-            String percorsoDll = Path.Combine(environment.ContentRootPath, @"plugins", $"{assemblyName}.dll");
+            string? folderPlugIn = configuration["commandAssemblies:folder"];
+            String percorsoDll;
+            if (String.IsNullOrEmpty(folderPlugIn))
+                folderPlugIn="plugins";
+            if (Path.IsPathFullyQualified(folderPlugIn))
+                percorsoDll = Path.Combine(folderPlugIn, $"{assemblyName}.dll");
+            else
+                percorsoDll = Path.Combine(environment.ContentRootPath, @"plugins", $"{assemblyName}.dll");
             logger.LogDebug($"percorsoDll: {percorsoDll}");
 
             if (!System.IO.File.Exists(percorsoDll))
