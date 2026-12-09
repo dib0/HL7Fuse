@@ -61,7 +61,7 @@ namespace HL7FuseWebApi
             Type tipoInterfaccia = typeof(TCommand);
 
             // Carica il singolo assembly
-            var loadContext = new PluginLoadContext(percorsoDll, typeof(TCommand));
+            var loadContext = new PluginLoadContext(logger, percorsoDll, typeof(TCommand));
             Assembly assembly = loadContext.LoadFromAssemblyPath(percorsoDll);
             logger.LogDebug($"assembly: {(assembly!=null?assembly.FullName:"(nesun assembly)")}");
             foreach (Type tipo in assembly.GetExportedTypes())

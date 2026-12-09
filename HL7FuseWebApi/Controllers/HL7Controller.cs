@@ -63,10 +63,7 @@ public class HL7Controller : ControllerBase
                 return BadRequest($"Errore grave: {hL7RequestInfo.ErrorMessage}");
             if (hL7RequestInfo?.ResponseMessage==null)
                 return BadRequest($"Errore grave, ResponseMessage is null");
-            return Ok(new
-            {
-                ResponseMessage = parser.Encode(hL7RequestInfo.ResponseMessage)
-            });
+            return Ok(parser.Encode(hL7RequestInfo.ResponseMessage));
         }
         catch (Exception ex)
         {
