@@ -10,20 +10,15 @@
     <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.12" />
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.12" />
     <PackageReference Include="Microsoft.Data.SqlClient" Version="6.1.6" />
+    <PackageReference Include="Microsoft.IdentityModel.Tokens.Saml" Version="8.25.0" />
     <PackageReference Include="Serilog.AspNetCore" Version="10.0.0" />
     <PackageReference Include="Serilog.Sinks.File" Version="7.0.0" />
+    <PackageReference Include="System.Security.Cryptography.Xml" Version="10.0.14" />
   </ItemGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\HL7Fuse.Services\HL7Fuse.Services.csproj" />
   </ItemGroup>
-
-  <ItemGroup>
-    <Reference Include="InITeC.Mdl.Synk.Doc.In.HL7">
-      <HintPath>bin\Debug\net10.0\InITeC.Mdl.Synk.Doc.In.HL7.dll</HintPath>
-    </Reference>
-  </ItemGroup>
-
   <ItemGroup>
     <Folder Include="Logs\" />
   </ItemGroup>

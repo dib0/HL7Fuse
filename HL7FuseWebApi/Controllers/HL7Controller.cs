@@ -4,7 +4,9 @@ using HL7FuseWebApi.Models;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.SignalR.Protocol;
+using Microsoft.Extensions.Caching.Memory;
 using Microsoft.IdentityModel.Tokens;
+using Microsoft.IdentityModel.Tokens.Saml2;
 using NHapi.Base.Model;
 using NHapi.Base.Parser;
 using SuperSocket.SocketBase.Command;
@@ -12,11 +14,14 @@ using System.IdentityModel.Tokens.Jwt;
 using System.Reflection;
 using System.Runtime.Loader;
 using System.Security.Claims;
+using System.Security.Cryptography.X509Certificates;
 using System.Text;
+using System.Xml;
 
 namespace HL7FuseWebApi.Controllers;
 
-[Authorize(AuthenticationSchemes = "Bearer")]
+//[Authorize(AuthenticationSchemes = "Bearer")]
+[Authorize]
 [ApiController]
 [Route("api/[controller]")]
 public class HL7Controller : ControllerBase
@@ -25,12 +30,14 @@ public class HL7Controller : ControllerBase
     private readonly IConfiguration _configuration;
     private readonly IServiceProvider _serviceProvider;
     private readonly IWebHostEnvironment _environment;
-    public HL7Controller(IConfiguration configuration, IServiceProvider serviceProvider, ILogger<HL7Controller> logger, IWebHostEnvironment webHostEnvironment)
+    private readonly IMemoryCache _cache;
+    public HL7Controller(IConfiguration configuration, IServiceProvider serviceProvider, ILogger<HL7Controller> logger, IWebHostEnvironment webHostEnvironment, IMemoryCache cache)
     {
         _configuration = configuration;
         _serviceProvider = serviceProvider;
         _logger = logger;
         _environment = webHostEnvironment;
+        _cache = cache;
     }
     [Produces("application/json")]
     [AllowAnonymous]
@@ -83,45 +90,61 @@ public class HL7Controller : ControllerBase
     [HttpPost("login")]
     public async Task<IActionResult> Login([FromForm] Login login)
     {
-        // Simulazione asincrona della verifica credenziali (sostituire con query su DB)
         await Task.CompletedTask;
 
-        if (login == null || String.IsNullOrEmpty(login.Client_Id) || String.IsNullOrEmpty(login.Client_Secret) || String.IsNullOrEmpty(login.Grant_Type))
-            return Unauthorized(new { message = "Credenziali vuote." });
-        if (login.Client_Id != _configuration["Jwt:Client_Id"] || login.Scope != _configuration["Jwt:Scope"] || login.Grant_Type != _configuration["Jwt:Grant_Type"])
-            return Unauthorized(new { message = "Credenziali non valide." });
-        else
+
+        string authMode = _configuration["AuthMode"] ?? "Jwt";
+        if (!authMode.Equals("Jwt", StringComparison.OrdinalIgnoreCase))
         {
-            // Generazione del token JWT
-            var jwtSettings = _configuration.GetSection("Jwt");
-            var securityKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(jwtSettings["Client_Secret"]!));
-            var credentials = new SigningCredentials(securityKey, SecurityAlgorithms.HmacSha256);
-
-            var claims = new[]
-            {
-                new Claim(JwtRegisteredClaimNames.Sub, login.Client_Id),
-                new Claim(JwtRegisteredClaimNames.Jti, Guid.NewGuid().ToString()),
-                new Claim(ClaimTypes.Name, login.Client_Id)
-            };
-            var expireTimeSecs = Convert.ToInt32(jwtSettings["Expire_Time"]);
-            var token = new JwtSecurityToken(
-                issuer: jwtSettings["Issuer"],
-                audience: jwtSettings["Audience"],
-                claims: claims,
-                expires: DateTime.UtcNow.AddSeconds(expireTimeSecs),
-                signingCredentials: credentials
-            );
-            JwtSecurityTokenHandler tokenHandler = new JwtSecurityTokenHandler();
-            tokenHandler.SetDefaultTimesOnTokenCreation = false;
-            var tokenString = tokenHandler.WriteToken(token);
-
-            return Ok(new
-            {
-                access_token = tokenString,
-                token_type = "Bearer",
-                expires_in = expireTimeSecs
-            });
+            return BadRequest(new { message = "Endpoint /login non necessario in modalità SAML2: inviare l'asserzione nell'header Authorization di /api/hl7/send." });
         }
+        string subjectId;
+
+        // --- FLUSSO CLASSICO JWT CLIENT CREDENTIALS ---
+        if (string.IsNullOrEmpty(login.Client_Id) || string.IsNullOrEmpty(login.Client_Secret))
+            return Unauthorized(new { message = "Credenziali vuote." });
+
+        if (login.Client_Id != _configuration["Jwt:Client_Id"] ||
+            login.Client_Secret != _configuration["Jwt:Client_Secret"] ||
+            login.Scope != _configuration["Jwt:Scope"] ||
+            login.Grant_Type != _configuration["Jwt:Grant_Type"])
+        {
+            return Unauthorized(new { message = "Credenziali non valide." });
+        }
+
+        subjectId = login.Client_Id;
+
+        // --- GENERAZIONE DEL TOKEN JWT (Comune a entrambe le modalità) ---
+        var jwtSettings = _configuration.GetSection("Jwt");
+        var securityKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(jwtSettings["Client_Secret"]!));
+        var credentials = new SigningCredentials(securityKey, SecurityAlgorithms.HmacSha256);
+
+        var claims = new[]
+        {
+        new Claim(JwtRegisteredClaimNames.Sub, subjectId),
+        new Claim(JwtRegisteredClaimNames.Jti, Guid.NewGuid().ToString()),
+        new Claim(ClaimTypes.Name, subjectId),
+        new Claim("auth_mode", authMode)
+    };
+
+        var expireTimeSecs = Convert.ToInt32(jwtSettings["Expire_Time"]);
+        var token = new JwtSecurityToken(
+            issuer: jwtSettings["Issuer"],
+            audience: jwtSettings["Audience"],
+            claims: claims,
+            expires: DateTime.UtcNow.AddSeconds(expireTimeSecs),
+            signingCredentials: credentials
+        );
+
+        var tokenHandler = new JwtSecurityTokenHandler { SetDefaultTimesOnTokenCreation = false };
+        var tokenString = tokenHandler.WriteToken(token);
+
+        return Ok(new
+        {
+            access_token = tokenString,
+            token_type = "Bearer",
+            expires_in = expireTimeSecs
+        });
     }
 
     [Authorize]

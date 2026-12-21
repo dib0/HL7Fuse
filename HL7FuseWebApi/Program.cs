@@ -4,6 +4,9 @@ using Microsoft.IdentityModel.Tokens;
 using Serilog;
 using System.Text;
 
+// Abilita la verifica delle firme XML SAML2 firmate con rsa-sha1 (usato da STS legacy / WSO2)
+AppContext.SetSwitch("Switch.System.Security.Cryptography.Xml.UseInsecureHashAlgorithms", true);
+
 // Configurazione di Serilog con Serilog.Sinks.RollingFile
 Log.Logger = new LoggerConfiguration()
     .MinimumLevel.Information()
@@ -18,7 +21,11 @@ Log.Logger = new LoggerConfiguration()
 try
 {
     var builder = WebApplication.CreateBuilder(args);
-
+    // Aumenta il limite dimensione header (utile per asserzioni SAML2 grandi nell'header Authorization)
+    builder.WebHost.ConfigureKestrel(options =>
+    {
+        options.Limits.MaxRequestHeadersTotalSize = 262144; // 64 KB
+    });
     // Collega Serilog all'host ASP.NET Core
     builder.Host.UseSerilog();
 
@@ -28,28 +35,38 @@ try
         options.InputFormatters.Insert(0, new RawStringInputFormatter());
     });
 
-    // 2. Configurazione Autenticazione JWT Bearer
-    var jwtSettings = builder.Configuration.GetSection("Jwt");
-    var key = Encoding.UTF8.GetBytes(jwtSettings["Client_Secret"]!);
+    // --- COMMUTAZIONE AUTENTICAZIONE (Jwt vs Saml2) ---
+    string authMode = builder.Configuration["AuthMode"] ?? "Jwt";
 
-    builder.Services.AddAuthentication(options =>
+    if (authMode.Equals("Saml2", StringComparison.OrdinalIgnoreCase))
     {
-        options.DefaultAuthenticateScheme = JwtBearerDefaults.AuthenticationScheme;
-        options.DefaultChallengeScheme = JwtBearerDefaults.AuthenticationScheme;
-    })
-    .AddJwtBearer(options =>
+        builder.Services.AddAuthentication("Saml2")
+            .AddScheme<Microsoft.AspNetCore.Authentication.AuthenticationSchemeOptions, Saml2AuthenticationHandler>("Saml2", null);
+    }
+    else
     {
-        options.TokenValidationParameters = new TokenValidationParameters
+        var jwtSettings = builder.Configuration.GetSection("Jwt");
+        var key = Encoding.UTF8.GetBytes(jwtSettings["Client_Secret"]!);
+
+        builder.Services.AddAuthentication(options =>
         {
-            ValidateIssuer = true,
-            ValidateAudience = true,
-            ValidateLifetime = true,
-            ValidateIssuerSigningKey = true,
-            ValidIssuer = jwtSettings["Issuer"],
-            ValidAudience = jwtSettings["Audience"],
-            IssuerSigningKey = new SymmetricSecurityKey(key)
-        };
-    });
+            options.DefaultAuthenticateScheme = JwtBearerDefaults.AuthenticationScheme;
+            options.DefaultChallengeScheme = JwtBearerDefaults.AuthenticationScheme;
+        })
+        .AddJwtBearer(options =>
+        {
+            options.TokenValidationParameters = new TokenValidationParameters
+            {
+                ValidateIssuer = jwtSettings.GetValue<bool>("ValidateIssuer"),
+                ValidateAudience = jwtSettings.GetValue<bool>("ValidateAudience"),
+                ValidateLifetime = jwtSettings.GetValue<bool>("ValidateLifetime"),
+                ValidateIssuerSigningKey = jwtSettings.GetValue<bool>("ValidateIssuerSigningKey"),
+                ValidIssuer = jwtSettings["Issuer"],
+                ValidAudience = jwtSettings["Audience"],
+                IssuerSigningKey = new SymmetricSecurityKey(key)
+            };
+        });
+    }
 
     builder.Services.AddAuthorization();
 
@@ -58,6 +75,7 @@ try
     //builder.Services.AddControllers();
     // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
     builder.Services.AddOpenApi();
+    builder.Services.AddMemoryCache();
 
     var app = builder.Build();
 
